@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quantitative Analysis · 逐项复读记录 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="Reread-QA"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="../03_Review_Handbooks/Glossary.html">术语</a><a href="../03_Review_Handbooks/Formulas.html">公式</a></nav></div></header><main class="shell single"><article id="lesson"><h1>Quantitative Analysis · 逐项复读记录</h1>
+<p>每行对应一条 2027 Part I 官方学习目标。复读时将英文动词与所需的操作、原有基础讲解及独立精读对照。计算条目核查输入、单位、选择方法的理由和结果用途；概念条目核查反例能否区分不同假设。下表列出复读判断与本轮独立复算的部分结果。</p>
+<p>本轮核查 120 条，补写 75 条，其余 45 条保留已充分展开的说明。另用 R 运行 57 组检算。可与<a href="Deep-QA.html">前一轮精读算式</a>及<a href="../00_Start_Here/Scope.html#qa-01">英文官方范围</a>对读。数值复算按对应讲义的教学假设与舍入精度进行。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>学习目标</th>
+<th>正文处理</th>
+<th>针对本条的复读判断</th>
+<th>检算结果或核对内容</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-01">QA-01 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-01-01"></a> 补列同一有限样本空间中原子结果、复合事件和事件族的关系。</td>
+<td>事件与粗分组可辨认数 8、4</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-02">QA-01 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-01-02"></a> 用互斥贷款月份和独立设备对照，已用联合概率检验两种定义。</td>
+<td>两正概率乘积 0.0006</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-03">QA-01 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-01-03"></a> 把共同违约转换为“得知另一户违约后”的风险增幅。</td>
+<td>条件违约率 7.43%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-04">QA-01 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-01-04"></a> 补齐概率质量逐格相加的金融用途，保留“至少／超过”的边界比较。</td>
+<td>门槛“至少”与“超过”概率 .15、.05、两种门槛给付差 .10 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-05">QA-01 / 05</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-01-05"></a> 同一交集换分母得到 15% 与 45%，已说明何时无从估计。</td>
+<td>正反条件率 15%、45%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-06">QA-01 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-01-06"></a> 用同组条件率不变、客户构成改变的反事实量化组合效应。</td>
+<td>新组合违约率 6.25%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-01.html#detail-07">QA-01 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-01-07"></a> 从联合概率的两个分解推出 Bayes 分子、分母及还原概率的方式。</td>
+<td>后验 24.62%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-02.html#detail-01">QA-02 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-02-01"></a> 累积函数跳点的左右端点已覆盖，用相同门槛验证两种尾概率。</td>
+<td>两种触发率 5%、20%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-02.html#detail-02">QA-02 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-02-02"></a> 同组数据先逐格算赔付再加权，已能辨别期望与非线性赔付。</td>
+<td>损失及赔付均值 .35、.15 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-02.html#detail-03">QA-02 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-02-03"></a> 把偏度和峰度落实到同一对有明确单位的损益与损失指标。</td>
+<td>偏度 2.667、普通峰度 8.111</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-02.html#detail-04">QA-02 / 04</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-02-04"></a> 密度高于 1、单位变化与混合分布的点质量均已有具体例。</td>
+<td>区间面积 .25</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-02.html#detail-05">QA-02 / 05</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-02-05"></a> 比较同一组离散损失的两个分位端点和四分位距，已说明正态换算限制。</td>
+<td>沿用已复算的正态 IQR 与标准差之比</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-02.html#detail-06">QA-02 / 06</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-02-06"></a> 七个线性变换结果与负斜率、退化情形已齐全，核对标准化后三、四阶矩的符号。</td>
+<td>均值、方差、SD、中位数、IQR</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-03.html#detail-01">QA-03 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-03-01"></a> 补正态、t 和 F 的同一小样本选择题，明确估计什么决定查哪张表。</td>
+<td>三种检验量 1、18、2.25</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-03.html#detail-02">QA-03 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-03-02"></a> 混合分布和可同时持有的组合已有分位数反例，补足方差拆分的理由。</td>
+<td>沿用已复算的状态加权均值与方差</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-01">QA-04 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-04-01"></a> 把精读共用的联合分布排成完整矩阵，解决跨小节辨认行列的困难。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-02">QA-04 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-04-02"></a> 已演示取边际时求和、给定状态时归一化，能区分条件风险与因果传染。</td>
+<td>违约行中的 B 违约率 40%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-03">QA-04 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-04-03"></a> 已按合同分别列支付，并在同一对手分布下更换触发条件对比。</td>
+<td>两合同均值 .32 与 1.12 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-04">QA-04 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-04-04"></a> 从中心化乘积展开到原始交叉矩，再说明统计量单位。</td>
+<td>沿用已复算的违约指示变量协方差</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-05">QA-04 / 05</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-04-05"></a> 以平方收益给出零相关但完全依赖的反例，已注明联合正态条件。</td>
+<td>沿用已复算的两指示变量相关系数</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-06">QA-04 / 06</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-04-06"></a> 金额放大、换成保障支付与确定手续费三个例子已区分缩放、反向和平移。</td>
+<td>沿用已复算的两笔损失的协方差，万元平方</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-07">QA-04 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-04-07"></a> 从损失加总的代数式交叉核到账簿的四种实际赔付。</td>
+<td>状态法均值、方差 2.6、51.24</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-08">QA-04 / 08</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-04-08"></a> 按 A 的状态分别算 B 的均损，再按状态权重还原无条件均损，链条完整。</td>
+<td>沿用已复算的两状态的条件均损与合计，万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-09">QA-04 / 09</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-04-09"></a> 已有“独立但不同分布”和“同分布但依赖”两种反事实。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-04.html#detail-10">QA-04 / 10</a></td>
+<td>已补写</td>
+<td><a id="qa-04-10"></a> 推导 iid 的多期缩放，指出可加的量及弱于 iid 的最小需求。</td>
+<td>沿用已复算的两日风险，零相关与相关 .5，以百分点计</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-01">QA-05 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-05-01"></a> 给出估计公式、自由度来源及波动对业务的解释。</td>
+<td>波动与均值 SE 为 1.6330、.8165 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-02">QA-05 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-05-02"></a> 抽四笔仍观察不到 1% 稀有违约的反例已把样本矩与总体矩分开。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-03">QA-05 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-05-03"></a> 已分别展示按 60 日取均值的可重复规则与本次 0.08% 的实现值。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-04">QA-05 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-05-04"></a> 用对称两点总体检验“无偏”与一次估计恰好正确的区别。</td>
+<td>两笔样本的无偏方差期望为 1</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-05">QA-05 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-05-05"></a> 推出不同精度下的最优权重，并说明等方差为何退化为等权。</td>
+<td>沿用已复算的逆方差权重及等权的估计方差</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-06">QA-05 / 06</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-05-06"></a> 已用选择性记录与只取首日两个反例分别检验一致性和无偏性。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-07">QA-05 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-05-07"></a> 区分 CLT 对均值预测精度与单日交易风险的应用。</td>
+<td>日均收益区间端点 −.046、.346 个百分点</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-08">QA-05 / 08</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-05-08"></a> 四笔不对称损失已有三阶四阶矩、两种峰度和小样本解释。</td>
+<td>沿用已复算的偏度及普通峰度</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-09">QA-05 / 09</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-05-09"></a> 同一组排序数据用经验逆 CDF 与插值法计算高分位并比较，已充分。</td>
+<td>沿用已复算的经验分位与线性插值分位</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-10">QA-05 / 10</a></td>
+<td>已补写</td>
+<td><a id="qa-05-10"></a> 补两均值的联合抽样协方差与任意头寸怎么映射到误差带。</td>
+<td>等权组合均值 SE .0954 个百分点</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-11">QA-05 / 11</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-05-11"></a> 同日成对样本已给出均值、交叉积、方差、相关及错配后果。</td>
+<td>沿用已复算的配对的样本协方差与相关</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-05.html#detail-12">QA-05 / 12</a></td>
+<td>已补写</td>
+<td><a id="qa-05-12"></a> 补三状态收益算例，使零协方差仍有非零共同偏度可直接验算。</td>
+<td>三／四阶交叉矩 2/3、0、2/3</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-01">QA-06 / 01</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-06-01"></a> 已把均值为零、单侧低估和业务等效区分，明确假设取决于误差记号。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-02">QA-06 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-06-02"></a> 正态统计量为负时三种尾概率已同例对照，并说明事后选尾失效。</td>
+<td>沿用已复算的负 z 值的右、左与双侧概率</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-03">QA-06 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-06-03"></a> 把检验功效表为备择分布下的面积，给出资金或样本预算上的含义。</td>
+<td>小效应检出率 12.61%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-04">QA-06 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-06-04"></a> 补相同双侧水平与不同单侧水平在阈值附近的具体反例。</td>
+<td>双侧区间及单侧下界 −.16、3.76、.155 bp</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-05">QA-06 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-06-05"></a> 给出查表与对称尾概率过程，并对照 p 值的条件方向和样本量。</td>
+<td>沿用已复算的右侧及双侧 p 值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-06">QA-06 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-06-06"></a> 已比较同一平均收益下单、双侧区间，进一步算清扣费后的实际决策边界。</td>
+<td>净收益单侧下界 −.0145 个百分点</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-07">QA-06 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-06-07"></a> 补 Welch 自由度、置信区间及订单配对的替代计算。</td>
+<td>Welch 差值区间 −3.54、−.46 bp</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-06.html#detail-08">QA-06 / 08</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-06-08"></a> 独立时至少一次误报、Bonferroni 在依赖下仍可用，已有选择偏差情境。</td>
+<td>沿用已复算的至少一次误报与 Bonferroni 单次阈值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-01">QA-07 / 01</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-07-01"></a> 参数线性、解释变量非线性与对响应取对数的后果已有清楚对照。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-02">QA-07 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-07-02"></a> 补从最小平方预测误差得到斜率截距的演算，让现成回归式有来源。</td>
+<td>三日 OLS 截距 .05、斜率 .825</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-03">QA-07 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-07-03"></a> 残差训练集正交与总体外生性已区分，补展示遗漏行业冲击如何改变系数归属。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-04">QA-07 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-07-04"></a> 增加斜率条件期望和方差的推导，明确正态分布与 Gauss–Markov 的角色。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-05">QA-07 / 05</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-07-05"></a> 已对照 beta 为零和为一的两项资金管理主张，给出检验和区间解释。</td>
+<td>沿用已复算的t 与 95% 区间端点</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-06">QA-07 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-07-06"></a> 给出有单位的左尾检验完整决策，区分显著性与对冲规模。</td>
+<td>左尾 p=.0062、冲击损益 −.30 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-07">QA-07 / 07</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-07-07"></a> 同一 t、p 值与区间结果已对应，已辨析显示舍入和不同 SE 的表面冲突。</td>
+<td>双侧 p 值 .0523</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-07.html#detail-08">QA-07 / 08</a></td>
+<td>已补写</td>
+<td><a id="qa-07-08"></a> 说明负斜率给相关系数符号，带截距条件已齐，补平方恒等式来源。</td>
+<td>沿用已复算的从决定系数恢复有符号相关</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-08.html#detail-01">QA-08 / 01</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-08-01"></a> 单因子和多因子的条件外生性，以及完全共线例子，均已相互辨析。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-08.html#detail-02">QA-08 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-08-02"></a> 已给部分回归的残差化步骤与固定市场因子的单位变化。</td>
+<td>沿用已复算的条件预测变化，以百分点计</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-08.html#detail-03">QA-08 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-08-03"></a> 已对比普通和调整拟合度，补说明调整值可以为负及使用基准。</td>
+<td>调整拟合度 −.0556</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-08.html#detail-04">QA-08 / 04</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-08-04"></a> 已把两条联合限制的 F 检验与置信椭圆示例对应，能判断候选系数向量。</td>
+<td>两个限制 F=7.50、Wald 距离 13</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-08.html#detail-05">QA-08 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-08-05"></a> 把平方和占比翻译成历史超额收益波动的解释度，并区分收益金额、胜率和未来表现。</td>
+<td>解释波动占比 62.5%、剩余 37.5%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-01">QA-09 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-09-01"></a> 从平方残差辅助回归说明为什么检验的是条件方差，区分诊断与修正。</td>
+<td>沿用已复算的辅助回归 LM 与 p 值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-02">QA-09 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-09-02"></a> 用同样三笔误差对比 OLS、WLS 的系数与稳健 SE 的变化对象。</td>
+<td>等权与逆方差均值 4.667、2.204 bp</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-03">QA-09 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-09-03"></a> 近共线 VIF 与完全共线无唯一解的比较和风险归因后果充分。</td>
+<td>沿用已复算的方差与标准误膨胀倍数</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-04">QA-09 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-09-04"></a> 把遗漏变量偏差的方向变为可复算的因子暴露。</td>
+<td>遗漏后的市场斜率 1.10</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-05">QA-09 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-09-05"></a> 区分逐步增删、样本内信息准则和样本外预测误差三种选择依据。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-06">QA-09 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-09-06"></a> 同一残差图保留和丢失的信息已有对比，补时间重排反例。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-07">QA-09 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-09-07"></a> 同一残差在两个杠杆水平下的 Cook 距离已能判断影响力，补解释高杠杆但低影响。</td>
+<td>沿用已复算的两点的 Cook 距离</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-09.html#detail-08">QA-09 / 08</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-09-08"></a> 已有线性无偏估计中的半正定方差差额证明，并标明无需正态。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-01">QA-10 / 01</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-10-01"></a> 常数均值仍可有随时间增大的方差，稳定方差也可有均值跳变，已覆盖三个条件。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-02">QA-10 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-10-02"></a> 补同一利差序列的经验 ACF 计算及小样本分母约定。</td>
+<td>两阶样本 ACF 0、−.5</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-03">QA-10 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-10-03"></a> 相邻平方共享冲击的具体反例已区分弱白噪声、独立和联合正态。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-04">QA-10 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-10-04"></a> 补写产生各期实现值的递推中间步骤及与预测的信息集区别。</td>
+<td>实现路径 3、4.8、3.88 bp</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-05">QA-10 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-10-05"></a> 补 MA 的方差和自协方差截尾推导，区分“水平没有记忆”与“创新影响有限”。</td>
+<td>方差 1.13、一期相关 −.319</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-06">QA-10 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-10-06"></a> 滞后多项式与逆根约定已有完整二阶例，补解释为何要求根在单位圆外。</td>
+<td>沿用已复算的AR 的两个特征根</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-07">QA-10 / 07</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-10-07"></a> 已推稳态均值、两期预测与半衰期，并说明负系数振荡。</td>
+<td>沿用已复算的长期均值、两期预测、半衰期</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-08">QA-10 / 08</a></td>
+<td>已补写</td>
+<td><a id="qa-10-08"></a> 补明确平稳性和可逆性的独立职责，示例验证两组根。</td>
+<td>沿用已复算的ARMA 冲击的前两期后续响应</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-09">QA-10 / 09</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-10-09"></a> 已用同一似然比较 AIC/BIC 的惩罚强度及滚动验证，保留。</td>
+<td>沿用已复算的两个 AIC 和两个 BIC</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-10">QA-10 / 10</a></td>
+<td>已补写</td>
+<td><a id="qa-10-10"></a> 补 AC 与 PAC 在二阶的数值求法，避免把“截尾”机械当作样本识别规则。</td>
+<td>二阶部分相关 0、.196</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-11">QA-10 / 11</a></td>
+<td>已补写</td>
+<td><a id="qa-10-11"></a> 解释两个端口检验如何把多阶相关汇入一个统计量，以及 Ljung–Box 的有限样本加权。</td>
+<td>沿用已复算的Box–Pierce 和 Ljung–Box</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-12">QA-10 / 12</a></td>
+<td>已补写</td>
+<td><a id="qa-10-12"></a> 明确从可观测历史走到点预测依赖的创新条件均值；区分实际创新、预测与线性投影。</td>
+<td>沿用已复算的两步 ARMA 点预测</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-13">QA-10 / 13</a></td>
+<td>已补写</td>
+<td><a id="qa-10-13"></a> 图中已有长期均值回复与未来一次观察的预测带，补误差方差的来源。</td>
+<td>长期方差与 95% 半宽 6.25、4.90</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-10.html#detail-14">QA-10 / 14</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-10-14"></a> 相同季节分组下，确定性季度均值与滞后四期的冲击传播已有对照。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-01">QA-11 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-11-01"></a> 明确指数化趋势给中位数须有条件中位数为零；增加同一趋势下的金额均值修正。</td>
+<td>对数正态条件均值 102.02</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-02">QA-11 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-11-02"></a> 基准季度、虚拟变量陷阱和各季水平已有演示。</td>
+<td>沿用已复算的四季拟合的基准与季节差值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-03">QA-11 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-11-03"></a> 加一对同趋势路径，区分应该去确定性趋势还是做差分。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-04">QA-11 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-11-04"></a> 补具有共同随机趋势的价格对，说明差分与保留长期价差各自用途。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-05">QA-11 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-11-05"></a> 补从水平 AR 写出 ADF 核心系数的变形，说明为何比较零而非一。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-06">QA-11 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-11-06"></a> 补三期累计预测的完整现金额及季度映射，区分“第 h 期”与“未来 h 期之和”。</td>
+<td>三期预测合计 165.5 百万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-11.html#detail-07">QA-11 / 07</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-11-07"></a> 均值区间与新观察区间已有数字与资金用途，核验方差合并和舍入。</td>
+<td>未来一次观察区间 101.45、122.55 百万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-01">QA-12 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-12-01"></a> 补含现金分红的单期收益式，从账户余额推导简单和连续收益。</td>
+<td>含息对数收益 .09531</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-02">QA-12 / 02</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-12-02"></a> 固定期间的方差、单位时间方差率、年化波动及期权隐含报价已有对照。</td>
+<td>沿用已复算的年方差率与年化波动率（后者以百分点计）</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-03">QA-12 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-12-03"></a> 同一均值方差但尾亏频率完全不同的双分布例已充分。</td>
+<td>沿用已复算的相同期望与方差的尾部投资</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-04">QA-12 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-12-04"></a> 从两个标准化矩误差推出 JB 两项权重，解释为何“四阶项除四”。</td>
+<td>沿用已复算的JB、偏度分量、峰度分量、渐近 p 值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-05">QA-12 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-12-05"></a> 幂律尾概率已有例题，补从目标超越概率反求应急资金门槛的逆问题。</td>
+<td>尾部门槛 8.71 百万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-06">QA-12 / 06</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-12-06"></a> 非线性期权式暴露已说明零相关下仍可完全依赖。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-07">QA-12 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-12-07"></a> 共同因子载荷及特有项假设已给出，补从乘积期望推导相关矩阵。</td>
+<td>沿用已复算的三对载荷导出的相关</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-12.html#detail-08">QA-12 / 08</a></td>
+<td>已补写</td>
+<td><a id="qa-12-08"></a> Spearman、Kendall 和 Pearson 的度量对象已有区别，补共同极端的实际估计口径。</td>
+<td>条件共跌频率 40%</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-01">QA-13 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-13-01"></a> 从模拟路径的二阶矩到折现估值的 MC 标准误，说明一批模拟点为何会偏离理论价。</td>
+<td>估价差为 .448 个 MC 标准误、二阶矩、样本方差、价格 SE 为 108、79.64、.857</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-02">QA-13 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-13-02"></a> 用稀有违约直接算重要性抽样的权重；错用加权规则会系统性高估风险。</td>
+<td>加权、未加权均损 1、10 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-03">QA-13 / 03</a></td>
+<td>已补写</td>
+<td><a id="qa-13-03"></a> 推导控制变量系数的选择，而非只记最优系数结论。</td>
+<td>沿用已复算的对偶均值方差、两独立路径方差、控制估计</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-04">QA-13 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-13-04"></a> 补从重抽样结果到估计量标准误的最后一步，并说明不可混用原始样本的 SD。</td>
+<td>均值自助标准误与样本 SD 为 1.414、2.828 万</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-05">QA-13 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-13-05"></a> 给出从种子演算数列及短周期的反例，让可复现与质量两个概念可分别检查。</td>
+<td>示例发生器八步回到初值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-06">QA-13 / 06</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-13-06"></a> 尾部资料量、序列依赖和制度变化有各自失效机制与边界，已充分。</td>
+<td>沿用已复算的99.9% 分位外尾部预期样本数</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-13.html#detail-07">QA-13 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-13-07"></a> 离散观察导致障碍漏触与有限模拟误差已有区别，补确定偏差方向的现金流比较。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-01">QA-14 / 01</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-14-01"></a> 预测信用风险与调整授信利率的因果问题已由同一业务变量区分。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-02">QA-14 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-14-02"></a> 两种缩放均已代入训练统计量，补指出归一化距离怎样改变相邻客户选择。</td>
+<td>两个标准化平方距离 5、4</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-03">QA-14 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-14-03"></a> 已从标签成熟日、同借款人信息和重复使用测试集三个角度辨析泄漏。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-04">QA-14 / 04</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-14-04"></a> 用训练与验证损失同降、背离两组例子辨析欠拟合和过拟合，并识别分布变化。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-05">QA-14 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-14-05"></a> 解释为何本例要求解协方差矩阵的特征向量，并标明降维和预测的目标不同。</td>
+<td>沿用已复算的PCA 特征值与第一分量解释度</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-06">QA-14 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-14-06"></a> K-means 已展示分配、更新、惯性和收敛，补对聚类与信用等级的区别。</td>
+<td>沿用已复算的K 均值更新前后 inertia</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-07">QA-14 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-14-07"></a> 已给 IDF 数值与否定词反例，补从词频到可送给模型的数值。</td>
+<td>TF–IDF .04494</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-08">QA-14 / 08</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-14-08"></a> 同一催收任务的监督、无监督和强化学习分别按可用标签、目标和动作后果区分。</td>
+<td>概念与条件对照</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-14.html#detail-09">QA-14 / 09</a></td>
+<td>已补写</td>
+<td><a id="qa-14-09"></a> 已有 Q 更新的目标和误差，补从折现总奖励拆出 Bellman 目标以及终止反例。</td>
+<td>终止时 Q=.85</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-01">QA-15 / 01</a></td>
+<td>已补写</td>
+<td><a id="qa-15-01"></a> 补从二元概率和违约条件损失到每笔贷款预期金额的转换。</td>
+<td>两种 PD 的预期损失 .60、1 万元</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-02">QA-15 / 02</a></td>
+<td>已补写</td>
+<td><a id="qa-15-02"></a> 把 ROC/AUC 的排序、阈值准确率与概率校准进一步用同一样本具体对照。</td>
+<td>四户 AUC=.75、两阈值召回率 .5 与 1</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-03">QA-15 / 03</a></td>
+<td>已复核，保留</td>
+<td><a id="qa-15-03"></a> 类别编码、对数赔率示例与折外编码的防泄漏边界已有明示。</td>
+<td>沿用已复算的给定行业的 Logistic 概率</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-04">QA-15 / 04</a></td>
+<td>已补写</td>
+<td><a id="qa-15-04"></a> LASSO 软阈值与 ridge 收缩已有数值和惩罚口径，补密集相关因子的金融区别。</td>
+<td>沿用已复算的LASSO 与 ridge 闭式解</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-05">QA-15 / 05</a></td>
+<td>已补写</td>
+<td><a id="qa-15-05"></a> 已有加权 Gini 和整树构建算法，补判断纯叶没有样本外保证。</td>
+<td>沿用已复算的父、切分后、改善的 Gini 值</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-06">QA-15 / 06</a></td>
+<td>已补写</td>
+<td><a id="qa-15-06"></a> 均值模型的误差方差公式已有结论，补从共同协方差展开并解释极限。</td>
+<td>沿用已复算的集成预测的剩余方差比</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-07">QA-15 / 07</a></td>
+<td>已补写</td>
+<td><a id="qa-15-07"></a> 补可计算的 SVM 距离与同类两户的可信边界对照，避免把分类得分当违约率。</td>
+<td>两客户离边界的距离 .089、.447</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-08">QA-15 / 08</a></td>
+<td>已补写</td>
+<td><a id="qa-15-08"></a> 补二元交叉熵的链式求导，解释为何输出层权重梯度是预测误差乘输入。</td>
+<td>沿用已复算的一次梯度更新及新概率</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/QA-15.html#detail-09">QA-15 / 09</a></td>
+<td>已补写</td>
+<td><a id="qa-15-09"></a> 已用漏报与误报的相对代价求模型交换点，补报核查名额受限时的决策差异。</td>
+<td>原阈值警报数 15、25</td>
+</tr>
+</tbody></table></div>
+<footer class="page-foot"><a href="../../08_Quality_Checks/Reread-QA.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article></main></body></html>

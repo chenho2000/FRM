@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>市场与产品 · 考点深化数值复核 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="Deep-FMP"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="../03_Review_Handbooks/Glossary.html">术语</a><a href="../03_Review_Handbooks/Formulas.html">公式</a></nav></div></header><main class="shell single"><article id="lesson"><h1>市场与产品 · 考点深化数值复核</h1>
+<p>下表列出新增讲解中经 Python 重新求值的表达式。输入、单位、时间与经济意义写在对应考点。百分数如在算式中乘 100 表示显示为百分数。数值核算与市场适用条件分别检查；实际合约按相应条款与日期。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>Reading / LO</th>
+<th>检算位置</th>
+<th>数值表达式</th>
+<th align="right">显示值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>FMP-01 / 02</td>
+<td><a href="../02_Core_Readings/FMP-01.html#detail-02">谁决定需要多少资本，资本又用来做什么？</a></td>
+<td><code>100*1.2/8</code></td>
+<td align="right">15.0</td>
+</tr>
+<tr>
+<td>FMP-01 / 02</td>
+<td><a href="../02_Core_Readings/FMP-01.html#detail-02">谁决定需要多少资本，资本又用来做什么？</a></td>
+<td><code>100*1.2/12</code></td>
+<td align="right">10.0</td>
+</tr>
+<tr>
+<td>FMP-02 / 02</td>
+<td><a href="../02_Core_Readings/FMP-02.html#detail-02">怎样把两年生命表变成等额年缴保费？</a></td>
+<td><code>100000*(.01/1.05+.99*.02/1.05**2)/(1+.99/1.05)</code></td>
+<td align="right">1,414.57</td>
+</tr>
+<tr>
+<td>FMP-02 / 02</td>
+<td><a href="../02_Core_Readings/FMP-02.html#detail-02">怎样把两年生命表变成等额年缴保费？</a></td>
+<td><code>100000*(.01/1.05+.99*.02/1.05**2)</code></td>
+<td align="right">2,748.30</td>
+</tr>
+<tr>
+<td>FMP-02 / 04</td>
+<td><a href="../02_Core_Readings/FMP-02.html#detail-04">退休金缺口由雇主还是职工承担？</a></td>
+<td><code>.015*30*80000</code></td>
+<td align="right">36,000</td>
+</tr>
+<tr>
+<td>FMP-02 / 06</td>
+<td><a href="../02_Core_Readings/FMP-02.html#detail-06">已赚、签单保费不同，为什么不能拿两个金额直接相减？</a></td>
+<td><code>100*(63/90+28/100)</code></td>
+<td align="right">98</td>
+</tr>
+<tr>
+<td>FMP-02 / 06</td>
+<td><a href="../02_Core_Readings/FMP-02.html#detail-06">已赚、签单保费不同，为什么不能拿两个金额直接相减？</a></td>
+<td><code>100*(63/90+28/100-4.5/90)</code></td>
+<td align="right">93</td>
+</tr>
+<tr>
+<td>FMP-03 / 03</td>
+<td><a href="../02_Core_Readings/FMP-03.html#detail-03">基金收到新申购而没有赚到钱，NAV 会怎样变化？</a></td>
+<td><code>1100/110</code></td>
+<td align="right">10.00</td>
+</tr>
+<tr>
+<td>FMP-03 / 05</td>
+<td><a href="../02_Core_Readings/FMP-03.html#detail-05">高水位与门槛相遇时，管理人能收哪部分业绩费？</a></td>
+<td><code>.2*(118-2-112)</code></td>
+<td align="right">0.80</td>
+</tr>
+<tr>
+<td>FMP-03 / 05</td>
+<td><a href="../02_Core_Readings/FMP-03.html#detail-05">高水位与门槛相遇时，管理人能收哪部分业绩费？</a></td>
+<td><code>100*((118-2-.2*(118-2-112))/100-1)</code></td>
+<td align="right">15.2</td>
+</tr>
+<tr>
+<td>FMP-04 / 04</td>
+<td><a href="../02_Core_Readings/FMP-04.html#detail-04">用同一终价怎样核对四个期权方向和远期？</a></td>
+<td><code>52-45</code></td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td>FMP-04 / 06</td>
+<td><a href="../02_Core_Readings/FMP-04.html#detail-06">对冲买方的总采购成本为何不等于衍生品支付？</a></td>
+<td><code>100*(43-(43-50))</code></td>
+<td align="right">5,000</td>
+</tr>
+<tr>
+<td>FMP-04 / 06</td>
+<td><a href="../02_Core_Readings/FMP-04.html#detail-06">对冲买方的总采购成本为何不等于衍生品支付？</a></td>
+<td><code>100*(43+2)</code></td>
+<td align="right">4,500</td>
+</tr>
+<tr>
+<td>FMP-04 / 06</td>
+<td><a href="../02_Core_Readings/FMP-04.html#detail-06">对冲买方的总采购成本为何不等于衍生品支付？</a></td>
+<td><code>100*(58-8+2)</code></td>
+<td align="right">5,200</td>
+</tr>
+<tr>
+<td>FMP-04 / 07</td>
+<td><a href="../02_Core_Readings/FMP-04.html#detail-07">比较投机策略时为什么必须说明名义量与资本？</a></td>
+<td><code>115-100-6</code></td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td>FMP-04 / 08</td>
+<td><a href="../02_Core_Readings/FMP-04.html#detail-08">“买便宜、卖贵”怎样变成已锁定的套利金额？</a></td>
+<td><code>86-80*1.05</code></td>
+<td align="right">2.00</td>
+</tr>
+<tr>
+<td>FMP-05 / 03</td>
+<td><a href="../02_Core_Readings/FMP-05.html#detail-03">相同币种的数字能否直接相加？</a></td>
+<td><code>max(10-9+3,0)</code></td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td>FMP-05 / 04</td>
+<td><a href="../02_Core_Readings/FMP-05.html#detail-04">初始保证金和每日追加分别从哪里取数？</a></td>
+<td><code>3*50*200*.05</code></td>
+<td align="right">1,500</td>
+</tr>
+<tr>
+<td>FMP-05 / 05</td>
+<td><a href="../02_Core_Readings/FMP-05.html#detail-05">借钱买股的维持保证金为什么在下跌时触发？</a></td>
+<td><code>5000/(200*(1-.25))</code></td>
+<td align="right">33.33</td>
+</tr>
+<tr>
+<td>FMP-05 / 05</td>
+<td><a href="../02_Core_Readings/FMP-05.html#detail-05">借钱买股的维持保证金为什么在下跌时触发？</a></td>
+<td><code>.25*(200*30)-(200*30-5000)</code></td>
+<td align="right">500</td>
+</tr>
+<tr>
+<td>FMP-05 / 08</td>
+<td><a href="../02_Core_Readings/FMP-05.html#detail-08">抵押品面值是不是可以直接从敞口中减去？</a></td>
+<td><code>12-10*(1-.05)</code></td>
+<td align="right">2.50</td>
+</tr>
+<tr>
+<td>FMP-06 / 05</td>
+<td><a href="../02_Core_Readings/FMP-06.html#detail-05">为什么今天 VM 已清，明天仍须有 IM？</a></td>
+<td><code>7-5</code></td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td>FMP-07 / 01</td>
+<td><a href="../02_Core_Readings/FMP-07.html#detail-01">看期货报价屏的数字，能否还原一张合约？</a></td>
+<td><code>250*.02</code></td>
+<td align="right">5.00</td>
+</tr>
+<tr>
+<td>FMP-07 / 06</td>
+<td><a href="../02_Core_Readings/FMP-07.html#detail-06">每天结算的经济盈亏与当期会计利润有何差别？</a></td>
+<td><code>2*100*(28-30)</code></td>
+<td align="right">-400</td>
+</tr>
+<tr>
+<td>FMP-07 / 06</td>
+<td><a href="../02_Core_Readings/FMP-07.html#detail-06">每天结算的经济盈亏与当期会计利润有何差别？</a></td>
+<td><code>2*100*(31-28)</code></td>
+<td align="right">600</td>
+</tr>
+<tr>
+<td>FMP-08 / 03</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-03">基差走强对买方与卖方怎样产生相反的商业后果？</a></td>
+<td><code>82+(90-84)</code></td>
+<td align="right">88</td>
+</tr>
+<tr>
+<td>FMP-08 / 04</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-04">交叉套保为什么需要回归，相关系数本身够不够？</a></td>
+<td><code>.75*4/5</code></td>
+<td align="right">0.60</td>
+</tr>
+<tr>
+<td>FMP-08 / 04</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-04">交叉套保为什么需要回归，相关系数本身够不够？</a></td>
+<td><code>16*(1-.75**2)</code></td>
+<td align="right">7.00</td>
+</tr>
+<tr>
+<td>FMP-08 / 05</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-05">平仓时业务端和期货端分别收多少钱？</a></td>
+<td><code>600*(40-36)</code></td>
+<td align="right">2,400</td>
+</tr>
+<tr>
+<td>FMP-08 / 06</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-06">数量回归和按价值套保为何不能混着用？</a></td>
+<td><code>.60*12000/500</code></td>
+<td align="right">14.40</td>
+</tr>
+<tr>
+<td>FMP-08 / 06</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-06">数量回归和按价值套保为何不能混着用？</a></td>
+<td><code>.60*12000/500*.96</code></td>
+<td align="right">13.824</td>
+</tr>
+<tr>
+<td>FMP-08 / 07</td>
+<td><a href="../02_Core_Readings/FMP-08.html#detail-07">把 beta 从 1.3 降到 0.8 要卖几手？</a></td>
+<td><code>(1.3-.8)*1200/30</code></td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td>FMP-09 / 01</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-01">USD/EUR 报价的“买”究竟是谁买什么？</a></td>
+<td><code>100000*1.091</code></td>
+<td align="right">109,100</td>
+</tr>
+<tr>
+<td>FMP-09 / 02</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-02">报价差该用点数还是基点？</a></td>
+<td><code>.001/1.0905*10000</code></td>
+<td align="right">9.17</td>
+</tr>
+<tr>
+<td>FMP-09 / 08</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-08">同一次汇率变动，两币的百分比为什么不同？</a></td>
+<td><code>100*(1.32/1.20-1)</code></td>
+<td align="right">10.00</td>
+</tr>
+<tr>
+<td>FMP-09 / 08</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-08">同一次汇率变动，两币的百分比为什么不同？</a></td>
+<td><code>100*(1.20/1.32-1)</code></td>
+<td align="right">-9.09</td>
+</tr>
+<tr>
+<td>FMP-09 / 09</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-09">购买力平价如何把两国的通胀放进同一比值？</a></td>
+<td><code>1.5*1.06/1.02</code></td>
+<td align="right">1.5588</td>
+</tr>
+<tr>
+<td>FMP-09 / 09</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-09">购买力平价如何把两国的通胀放进同一比值？</a></td>
+<td><code>100*(1.06/1.02-1)</code></td>
+<td align="right">3.92</td>
+</tr>
+<tr>
+<td>FMP-09 / 10</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-10">名义利率高就一定有较高购买力收益吗？</a></td>
+<td><code>100*(1.08/1.05-1)</code></td>
+<td align="right">2.857</td>
+</tr>
+<tr>
+<td>FMP-09 / 11</td>
+<td><a href="../02_Core_Readings/FMP-09.html#detail-11">从今天的 1 单位外币如何复制远期汇率？</a></td>
+<td><code>1.25*1.04/1.02</code></td>
+<td align="right">1.27451</td>
+</tr>
+<tr>
+<td>FMP-10 / 02</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-02">借来的股在除息日发生了什么？</a></td>
+<td><code>80*(25-22)-80*.4-16</code></td>
+<td align="right">192</td>
+</tr>
+<tr>
+<td>FMP-10 / 04</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-04">市场远期过低时，反套利如何运作？</a></td>
+<td><code>150/.98</code></td>
+<td align="right">153.0612</td>
+</tr>
+<tr>
+<td>FMP-10 / 04</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-04">市场远期过低时，反套利如何运作？</a></td>
+<td><code>150/.98-151</code></td>
+<td align="right">2.0612</td>
+</tr>
+<tr>
+<td>FMP-10 / 05</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-05">为什么同一标的和到期会有不同的旧合约价值？</a></td>
+<td><code>.98*(110-108)</code></td>
+<td align="right">1.96</td>
+</tr>
+<tr>
+<td>FMP-10 / 05</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-05">为什么同一标的和到期会有不同的旧合约价值？</a></td>
+<td><code>.98*(110-114)</code></td>
+<td align="right">-3.92</td>
+</tr>
+<tr>
+<td>FMP-10 / 06</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-06">有现金股息、有股息率和无收入时怎样共用一个估值式？</a></td>
+<td><code>80-82*.96</code></td>
+<td align="right">1.28</td>
+</tr>
+<tr>
+<td>FMP-10 / 06</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-06">有现金股息、有股息率和无收入时怎样共用一个估值式？</a></td>
+<td><code>80-2-82*.96</code></td>
+<td align="right">-0.72</td>
+</tr>
+<tr>
+<td>FMP-10 / 06</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-06">有现金股息、有股息率和无收入时怎样共用一个估值式？</a></td>
+<td><code>80*exp(-.02)-82*.96</code></td>
+<td align="right">-0.3041</td>
+</tr>
+<tr>
+<td>FMP-10 / 08</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-08">指数期货怎样检查价格偏离并把指数点数变成钱？</a></td>
+<td><code>3000*exp(.01)</code></td>
+<td align="right">3,030.151</td>
+</tr>
+<tr>
+<td>FMP-10 / 08</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-08">指数期货怎样检查价格偏离并把指数点数变成钱？</a></td>
+<td><code>75000*exp(.01)</code></td>
+<td align="right">75,753.76</td>
+</tr>
+<tr>
+<td>FMP-10 / 08</td>
+<td><a href="../02_Core_Readings/FMP-10.html#detail-08">指数期货怎样检查价格偏离并把指数点数变成钱？</a></td>
+<td><code>(3050-3000*exp(.01))*25</code></td>
+<td align="right">496.24</td>
+</tr>
+<tr>
+<td>FMP-11 / 05</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-05">一个过高的可成交远期能带来多少现金套利？</a></td>
+<td><code>220-200*1.04-6</code></td>
+<td align="right">6.00</td>
+</tr>
+<tr>
+<td>FMP-11 / 06</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-06">实物利率以实物支付时如何定价？</a></td>
+<td><code>100*1.05/1.02</code></td>
+<td align="right">102.9412</td>
+</tr>
+<tr>
+<td>FMP-11 / 07</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-07">为什么消费型商品的无套利界限常只有一侧容易执行？</a></td>
+<td><code>100*(.06-log(1.01))</code></td>
+<td align="right">5.005</td>
+</tr>
+<tr>
+<td>FMP-11 / 08</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-08">仓费分两次支付怎样转换为统一的远期成本？</a></td>
+<td><code>51*1.02**2+1.02</code></td>
+<td align="right">54.0804</td>
+</tr>
+<tr>
+<td>FMP-11 / 09</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-09">一张远期和一笔存款怎样造出未来一吨商品的价值？</a></td>
+<td><code>100*(110/(105/1.05)-1)</code></td>
+<td align="right">10.0</td>
+</tr>
+<tr>
+<td>FMP-11 / 10</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-10">总波动高为什么不一定要求更高的远期风险补偿？</a></td>
+<td><code>110*1.05/1.1</code></td>
+<td align="right">105.00</td>
+</tr>
+<tr>
+<td>FMP-11 / 10</td>
+<td><a href="../02_Core_Readings/FMP-11.html#detail-10">总波动高为什么不一定要求更高的远期风险补偿？</a></td>
+<td><code>110*1.05</code></td>
+<td align="right">115.50</td>
+</tr>
+<tr>
+<td>FMP-12 / 02</td>
+<td><a href="../02_Core_Readings/FMP-12.html#detail-02">执行价、盈亏平衡价与行权决定怎样在同一题出现？</a></td>
+<td><code>100*(40-38-3)</code></td>
+<td align="right">-100</td>
+</tr>
+<tr>
+<td>FMP-13 / 02</td>
+<td><a href="../02_Core_Readings/FMP-13.html#detail-02">如何用上下界排除一个看似便宜的报价？</a></td>
+<td><code>68-65*.94</code></td>
+<td align="right">6.90</td>
+</tr>
+<tr>
+<td>FMP-13 / 02</td>
+<td><a href="../02_Core_Readings/FMP-13.html#detail-02">如何用上下界排除一个看似便宜的报价？</a></td>
+<td><code>72-65*.94</code></td>
+<td align="right">10.90</td>
+</tr>
+<tr>
+<td>FMP-13 / 03</td>
+<td><a href="../02_Core_Readings/FMP-13.html#detail-03">欧式平价被违反时，如何决定买卖方向？</a></td>
+<td><code>3+68-65*.94</code></td>
+<td align="right">9.90</td>
+</tr>
+<tr>
+<td>FMP-13 / 03</td>
+<td><a href="../02_Core_Readings/FMP-13.html#detail-03">欧式平价被违反时，如何决定买卖方向？</a></td>
+<td><code>11+65*.94-3-68</code></td>
+<td align="right">1.10</td>
+</tr>
+<tr>
+<td>FMP-14 / 01</td>
+<td><a href="../02_Core_Readings/FMP-14.html#detail-01">愿意放弃上行，还是愿意花钱买下限？</a></td>
+<td><code>min(30,55)-48</code></td>
+<td align="right">-18</td>
+</tr>
+<tr>
+<td>FMP-14 / 02</td>
+<td><a href="../02_Core_Readings/FMP-14.html#detail-02">本金保护票据的参与率由哪两项价格约束？</a></td>
+<td><code>100*8/12</code></td>
+<td align="right">66.67</td>
+</tr>
+<tr>
+<td>FMP-14 / 03</td>
+<td><a href="../02_Core_Readings/FMP-14.html#detail-03">怎样从每一段的斜率验证价差策略？</a></td>
+<td><code>max(55-50,0)-max(45-50,0)</code></td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td>FMP-14 / 03</td>
+<td><a href="../02_Core_Readings/FMP-14.html#detail-03">怎样从每一段的斜率验证价差策略？</a></td>
+<td><code>max(48-45,0)-2*max(48-50,0)+max(48-55,0)</code></td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td>FMP-15 / 03</td>
+<td><a href="../02_Core_Readings/FMP-15.html#detail-03">零初始现金为什么不等于零经济成本？</a></td>
+<td><code>2.5*1.04</code></td>
+<td align="right">2.60</td>
+</tr>
+<tr>
+<td>FMP-15 / 05</td>
+<td><a href="../02_Core_Readings/FMP-15.html#detail-05">拿两条实际路径，怎样区分十种异型权利？</a></td>
+<td><code>(100+85+110)/3</code></td>
+<td align="right">98.33</td>
+</tr>
+<tr>
+<td>FMP-15 / 05</td>
+<td><a href="../02_Core_Readings/FMP-15.html#detail-05">拿两条实际路径，怎样区分十种异型权利？</a></td>
+<td><code>max(.5*110+.5*95-100,0)</code></td>
+<td align="right">2.50</td>
+</tr>
+<tr>
+<td>FMP-15 / 06</td>
+<td><a href="../02_Core_Readings/FMP-15.html#detail-06">波动从 20% 变到 30%，两种 swap 的支付为何不是同比例？</a></td>
+<td><code>100000*(.3**2-.04)</code></td>
+<td align="right">5,000</td>
+</tr>
+<tr>
+<td>FMP-15 / 06</td>
+<td><a href="../02_Core_Readings/FMP-15.html#detail-06">波动从 20% 变到 30%，两种 swap 的支付为何不是同比例？</a></td>
+<td><code>100000*(.3-.2)</code></td>
+<td align="right">10,000</td>
+</tr>
+<tr>
+<td>FMP-15 / 07</td>
+<td><a href="../02_Core_Readings/FMP-15.html#detail-07">哪一种复制能在每条路径保持，哪一种只是近似？</a></td>
+<td><code>max(100.4-100,0)-max(100.4-101,0)</code></td>
+<td align="right">0.4</td>
+</tr>
+<tr>
+<td>FMP-16 / 02</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-02">同为 8% 报价，两年后的余额差在哪里？</a></td>
+<td><code>10000*1.08**2</code></td>
+<td align="right">11,664.00</td>
+</tr>
+<tr>
+<td>FMP-16 / 02</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-02">同为 8% 报价，两年后的余额差在哪里？</a></td>
+<td><code>10000*(1+.08/4)**8</code></td>
+<td align="right">11,716.59</td>
+</tr>
+<tr>
+<td>FMP-16 / 02</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-02">同为 8% 报价，两年后的余额差在哪里？</a></td>
+<td><code>10000*exp(.16)</code></td>
+<td align="right">11,735.11</td>
+</tr>
+<tr>
+<td>FMP-16 / 03</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-03">半年付息怎样避免把票息金额或期限翻倍？</a></td>
+<td><code>30/1.02+30/1.02**2+1030/1.02**3</code></td>
+<td align="right">1,028.84</td>
+</tr>
+<tr>
+<td>FMP-16 / 04</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-04">用不同 spot 折现与用一个 YTM 折现为什么都能得市场价？</a></td>
+<td><code>6/1.02+106/1.05**2</code></td>
+<td align="right">102.0275</td>
+</tr>
+<tr>
+<td>FMP-16 / 05</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-05">如何从现金流权重推到 Macaulay、modified 和 dollar duration？</a></td>
+<td><code>(5/1.05+2*105/1.05**2)/100</code></td>
+<td align="right">1.95238</td>
+</tr>
+<tr>
+<td>FMP-16 / 05</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-05">如何从现金流权重推到 Macaulay、modified 和 dollar duration？</a></td>
+<td><code>(5/1.05+2*105/1.05**2)/105</code></td>
+<td align="right">1.85941</td>
+</tr>
+<tr>
+<td>FMP-16 / 05</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-05">如何从现金流权重推到 Macaulay、modified 和 dollar duration？</a></td>
+<td><code>(5/1.05+2*105/1.05**2)/1.05*.0001</code></td>
+<td align="right">0.01859</td>
+</tr>
+<tr>
+<td>FMP-16 / 07</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-07">用正负两个方向检验 Taylor 近似是否合理？</a></td>
+<td><code>100*(-4*.005+.5*25*.005**2)</code></td>
+<td align="right">-1.96875</td>
+</tr>
+<tr>
+<td>FMP-16 / 07</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-07">用正负两个方向检验 Taylor 近似是否合理？</a></td>
+<td><code>100*(4*.005+.5*25*.005**2)</code></td>
+<td align="right">2.03125</td>
+</tr>
+<tr>
+<td>FMP-16 / 08</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-08">三年 spot 能直接减去一年 spot 得到两年远期吗？</a></td>
+<td><code>100*((1.05**3/1.03)**.5-1)</code></td>
+<td align="right">6.0145</td>
+</tr>
+<tr>
+<td>FMP-16 / 09</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-09">FRA 的钱在段初拿还是段末拿？</a></td>
+<td><code>2000000*.5*(.05-.04)</code></td>
+<td align="right">10,000</td>
+</tr>
+<tr>
+<td>FMP-16 / 09</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-09">FRA 的钱在段初拿还是段末拿？</a></td>
+<td><code>2000000*.5*(.05-.04)/(1+.05*.5)</code></td>
+<td align="right">9,756.10</td>
+</tr>
+<tr>
+<td>FMP-16 / 10</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-10">为什么 stripping 或 bootstrap 每步只剩一个未知数？</a></td>
+<td><code>(100-4*.96)/104</code></td>
+<td align="right">0.924615</td>
+</tr>
+<tr>
+<td>FMP-16 / 10</td>
+<td><a href="../02_Core_Readings/FMP-16.html#detail-10">为什么 stripping 或 bootstrap 每步只剩一个未知数？</a></td>
+<td><code>100*(((100-4*.96)/104)**(-.5)-1)</code></td>
+<td align="right">3.9967</td>
+</tr>
+<tr>
+<td>FMP-17 / 03</td>
+<td><a href="../02_Core_Readings/FMP-17.html#detail-03">高收益债给出的高票息，不一定是现在收到的现金？</a></td>
+<td><code>100*1.08**2</code></td>
+<td align="right">116.64</td>
+</tr>
+<tr>
+<td>FMP-17 / 04</td>
+<td><a href="../02_Core_Readings/FMP-17.html#detail-04">应如何分开衡量 default risk 和 spread risk？</a></td>
+<td><code>100*(-4*.005)</code></td>
+<td align="right">-2.0</td>
+</tr>
+<tr>
+<td>FMP-17 / 08</td>
+<td><a href="../02_Core_Readings/FMP-17.html#detail-08">一家大发行人倒下，为什么会得到两种违约率？</a></td>
+<td><code>100*50/(50+150)</code></td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td>FMP-17 / 08</td>
+<td><a href="../02_Core_Readings/FMP-17.html#detail-08">一家大发行人倒下，为什么会得到两种违约率？</a></td>
+<td><code>50*(1-.35)</code></td>
+<td align="right">32.50</td>
+</tr>
+<tr>
+<td>FMP-17 / 09</td>
+<td><a href="../02_Core_Readings/FMP-17.html#detail-09">买一只信用债，怎样把承诺收益变成概率加权的回报？</a></td>
+<td><code>100*((.96*105+.04*40)/98-1)</code></td>
+<td align="right">4.490</td>
+</tr>
+<tr>
+<td>FMP-17 / 09</td>
+<td><a href="../02_Core_Readings/FMP-17.html#detail-09">买一只信用债，怎样把承诺收益变成概率加权的回报？</a></td>
+<td><code>100*(105/98-1)</code></td>
+<td align="right">7.143</td>
+</tr>
+<tr>
+<td>FMP-18 / 02</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-02">为什么同额月供中首月本金比较少？</a></td>
+<td><code>120000*.005/(1-1.005**-60)</code></td>
+<td align="right">2,319.94</td>
+</tr>
+<tr>
+<td>FMP-18 / 02</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-02">为什么同额月供中首月本金比较少？</a></td>
+<td><code>120000*.005/(1-1.005**-60)-600</code></td>
+<td align="right">1,719.94</td>
+</tr>
+<tr>
+<td>FMP-18 / 02</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-02">为什么同额月供中首月本金比较少？</a></td>
+<td><code>120000-(120000*.005/(1-1.005**-60)-600)</code></td>
+<td align="right">118,280.06</td>
+</tr>
+<tr>
+<td>FMP-18 / 02</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-02">为什么同额月供中首月本金比较少？</a></td>
+<td><code>(120000-(120000*.005/(1-1.005**-60)-600))*.005</code></td>
+<td align="right">591.40</td>
+</tr>
+<tr>
+<td>FMP-18 / 04</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-04">已约定归本后，为什么要从剩余本金算 SMM？</a></td>
+<td><code>.6*5+.4*7</code></td>
+<td align="right">5.80</td>
+</tr>
+<tr>
+<td>FMP-18 / 04</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-04">已约定归本后，为什么要从剩余本金算 SMM？</a></td>
+<td><code>.6*120+.4*240</code></td>
+<td align="right">168.0</td>
+</tr>
+<tr>
+<td>FMP-18 / 04</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-04">已约定归本后，为什么要从剩余本金算 SMM？</a></td>
+<td><code>100*(1-.99**12)</code></td>
+<td align="right">11.362</td>
+</tr>
+<tr>
+<td>FMP-18 / 05</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-05">买方下单后，哪些现金流还不能由票息一项决定？</a></td>
+<td><code>1000000*.8*1.02</code></td>
+<td align="right">816,000</td>
+</tr>
+<tr>
+<td>FMP-18 / 07</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-07">Dollar roll 的 drop 是否足以补偿放弃的本息？</a></td>
+<td><code>101-100.60+.20-.55</code></td>
+<td align="right">0.05</td>
+</tr>
+<tr>
+<td>FMP-18 / 09</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-09">为什么利率路径必须同时进入贴现与预付？</a></td>
+<td><code>(.5*104*.98+.5*96*.92)</code></td>
+<td align="right">95.120</td>
+</tr>
+<tr>
+<td>FMP-18 / 10</td>
+<td><a href="../02_Core_Readings/FMP-18.html#detail-10">OAS 怎样从一个价格反解，何时不能直接横比？</a></td>
+<td><code>10000*log(101/100)</code></td>
+<td align="right">99.50</td>
+</tr>
+<tr>
+<td>FMP-19 / 01</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-01">比较 ACT/360、ACT/365、Actual/Actual 和 30/360</a></td>
+<td><code>100000*.06*30/360</code></td>
+<td align="right">500.00</td>
+</tr>
+<tr>
+<td>FMP-19 / 01</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-01">比较 ACT/360、ACT/365、Actual/Actual 和 30/360</a></td>
+<td><code>100000*.06*30/365</code></td>
+<td align="right">493.15</td>
+</tr>
+<tr>
+<td>FMP-19 / 01</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-01">比较 ACT/360、ACT/365、Actual/Actual 和 30/360</a></td>
+<td><code>3*30/182</code></td>
+<td align="right">0.4945</td>
+</tr>
+<tr>
+<td>FMP-19 / 02</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-02">为什么 T-bill 银行贴现率不等于投资回报率？</a></td>
+<td><code>100*1.5/98.5</code></td>
+<td align="right">1.5228</td>
+</tr>
+<tr>
+<td>FMP-19 / 02</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-02">为什么 T-bill 银行贴现率不等于投资回报率？</a></td>
+<td><code>100*(1.5/98.5)*365/120</code></td>
+<td align="right">4.6320</td>
+</tr>
+<tr>
+<td>FMP-19 / 03</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-03">交易台报价不含息，实际怎么付？</a></td>
+<td><code>2*61/184</code></td>
+<td align="right">0.66304</td>
+</tr>
+<tr>
+<td>FMP-19 / 03</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-03">交易台报价不含息，实际怎么付？</a></td>
+<td><code>101.5+2*61/184</code></td>
+<td align="right">102.16304</td>
+</tr>
+<tr>
+<td>FMP-19 / 04</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-04">Conversion factor 为什么通常不会恰为 1？</a></td>
+<td><code>2.5*(1-1.03**-16)/.03+100*1.03**-16</code></td>
+<td align="right">93.7194</td>
+</tr>
+<tr>
+<td>FMP-19 / 04</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-04">Conversion factor 为什么通常不会恰为 1？</a></td>
+<td><code>(2.5*(1-1.03**-16)/.03+100*1.03**-16)/100</code></td>
+<td align="right">0.9372</td>
+</tr>
+<tr>
+<td>FMP-19 / 05</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-05">同日买券交割，怎样避免把应计利息计算两次？</a></td>
+<td><code>98.70-112*.88</code></td>
+<td align="right">0.14</td>
+</tr>
+<tr>
+<td>FMP-19 / 05</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-05">同日买券交割，怎样避免把应计利息计算两次？</a></td>
+<td><code>100-112*.89</code></td>
+<td align="right">0.32</td>
+</tr>
+<tr>
+<td>FMP-19 / 07</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-07">用现货融资复制特定交割，如何推回期货报价？</a></td>
+<td><code>(102.4-1.2)*1.015</code></td>
+<td align="right">102.7180</td>
+</tr>
+<tr>
+<td>FMP-19 / 07</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-07">用现货融资复制特定交割，如何推回期货报价？</a></td>
+<td><code>((102.4-1.2)*1.015-.45)/.92</code></td>
+<td align="right">111.1609</td>
+</tr>
+<tr>
+<td>FMP-19 / 08</td>
+<td><a href="../02_Core_Readings/FMP-19.html#detail-08">为什么手数配的是 dollar DV01？</a></td>
+<td><code>3600/(60/.8)</code></td>
+<td align="right">48</td>
+</tr>
+<tr>
+<td>FMP-20 / 01</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-01">固定腿和浮动腿在哪天定价，在哪天支付？</a></td>
+<td><code>5000*.25*(.032-.04)</code></td>
+<td align="right">-10.00</td>
+</tr>
+<tr>
+<td>FMP-20 / 01</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-01">固定腿和浮动腿在哪天定价，在哪天支付？</a></td>
+<td><code>5000*.25*(.052-.04)</code></td>
+<td align="right">15.00</td>
+</tr>
+<tr>
+<td>FMP-20 / 02</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-02">同一笔 swap 如何把浮息借款变成固息，或改变资产收益？</a></td>
+<td><code>2000*.25*(.04+.006)</code></td>
+<td align="right">23.00</td>
+</tr>
+<tr>
+<td>FMP-20 / 03</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-03">Dealer 双边报价赚取的价差，如何与其风险相联系？</a></td>
+<td><code>100000000*.25*(.041-.04)</code></td>
+<td align="right">25,000</td>
+</tr>
+<tr>
+<td>FMP-20 / 04</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-04">Confirmation 中哪一处小差异会变成真实付款？</a></td>
+<td><code>10000000*.04*92/360</code></td>
+<td align="right">102,222.22</td>
+</tr>
+<tr>
+<td>FMP-20 / 04</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-04">Confirmation 中哪一处小差异会变成真实付款？</a></td>
+<td><code>10000000*.04*92/365</code></td>
+<td align="right">100,821.92</td>
+</tr>
+<tr>
+<td>FMP-20 / 06</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-06">如何从市场报价推出折现因子，选对曲线？</a></td>
+<td><code>1/1.04</code></td>
+<td align="right">0.961538</td>
+</tr>
+<tr>
+<td>FMP-20 / 06</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-06">如何从市场报价推出折现因子，选对曲线？</a></td>
+<td><code>(1-.045/1.04)/1.045</code></td>
+<td align="right">0.915532</td>
+</tr>
+<tr>
+<td>FMP-20 / 06</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-06">如何从市场报价推出折现因子，选对曲线？</a></td>
+<td><code>100*(((1-.045/1.04)/1.045)**(-.5)-1)</code></td>
+<td align="right">4.5113</td>
+</tr>
+<tr>
+<td>FMP-20 / 07</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-07">距下一次重设还有半年，如何用两只债券估值？</a></td>
+<td><code>5*.98+105*.93</code></td>
+<td align="right">102.55</td>
+</tr>
+<tr>
+<td>FMP-20 / 07</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-07">距下一次重设还有半年，如何用两只债券估值？</a></td>
+<td><code>104*.98</code></td>
+<td align="right">101.92</td>
+</tr>
+<tr>
+<td>FMP-20 / 07</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-07">距下一次重设还有半年，如何用两只债券估值？</a></td>
+<td><code>5*.98+105*.93-104*.98</code></td>
+<td align="right">+0.63</td>
+</tr>
+<tr>
+<td>FMP-20 / 08</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-08">如何把同一笔旧合约拆为 FRA 并核对正负号？</a></td>
+<td><code>100*(.98/.93-1)</code></td>
+<td align="right">5.3763</td>
+</tr>
+<tr>
+<td>FMP-20 / 08</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-08">如何把同一笔旧合约拆为 FRA 并核对正负号？</a></td>
+<td><code>(5-100*(.98/.93-1))*.93</code></td>
+<td align="right">-0.35</td>
+</tr>
+<tr>
+<td>FMP-20 / 08</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-08">如何把同一笔旧合约拆为 FRA 并核对正负号？</a></td>
+<td><code>.98+(5-100*(.98/.93-1))*.93</code></td>
+<td align="right">+0.63</td>
+</tr>
+<tr>
+<td>FMP-20 / 10</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-10">两币种的利息和本金怎样折成同一种价值？</a></td>
+<td><code>2*.98+102*.95</code></td>
+<td align="right">98.86</td>
+</tr>
+<tr>
+<td>FMP-20 / 10</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-10">两币种的利息和本金怎样折成同一种价值？</a></td>
+<td><code>5*.96+105*.91</code></td>
+<td align="right">100.35</td>
+</tr>
+<tr>
+<td>FMP-20 / 10</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-10">两币种的利息和本金怎样折成同一种价值？</a></td>
+<td><code>1.10*(2*.98+102*.95)-(5*.96+105*.91)</code></td>
+<td align="right">+8.396</td>
+</tr>
+<tr>
+<td>FMP-20 / 11</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-11">能否用两张不同时点的外汇远期还原同一价值？</a></td>
+<td><code>1.1*.98/.96</code></td>
+<td align="right">1.12292</td>
+</tr>
+<tr>
+<td>FMP-20 / 11</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-11">能否用两张不同时点的外汇远期还原同一价值？</a></td>
+<td><code>1.1*.95/.91</code></td>
+<td align="right">1.14835</td>
+</tr>
+<tr>
+<td>FMP-20 / 11</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-11">能否用两张不同时点的外汇远期还原同一价值？</a></td>
+<td><code>.96*(2*1.1*.98/.96-5)</code></td>
+<td align="right">-2.644</td>
+</tr>
+<tr>
+<td>FMP-20 / 11</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-11">能否用两张不同时点的外汇远期还原同一价值？</a></td>
+<td><code>.91*(102*1.1*.95/.91-105)</code></td>
+<td align="right">+11.040</td>
+</tr>
+<tr>
+<td>FMP-20 / 13</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-13">为什么信用风险由正替代价值决定，还要估未来敞口？</a></td>
+<td><code>max(3-1.2-1,0)</code></td>
+<td align="right">0.80</td>
+</tr>
+<tr>
+<td>FMP-20 / 13</td>
+<td><a href="../02_Core_Readings/FMP-20.html#detail-13">为什么信用风险由正替代价值决定，还要估未来敞口？</a></td>
+<td><code>(3-1.2-1)*(1-.4)</code></td>
+<td align="right">0.48</td>
+</tr>
+</tbody></table></div>
+<p>本轮覆盖 20 个 Reading、169 个独立深化小节，表内共 143 项数值。定性判断依题设比较交易双方、风险传导路径、现金流日期与适用条件；主要内容依据详见<a href="../07_Sources/FMP.html">本区来源</a>。</p>
+<footer class="page-foot"><a href="../../08_Quality_Checks/Deep-FMP.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article></main></body></html>

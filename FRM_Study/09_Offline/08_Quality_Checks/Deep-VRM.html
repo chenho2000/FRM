@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Valuation and Risk Models · 深读算例核验 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="Deep-VRM"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="../03_Review_Handbooks/Glossary.html">术语</a><a href="../03_Review_Handbooks/Formulas.html">公式</a></nav></div></header><main class="shell"><article id="lesson"><h1>Valuation and Risk Models · 深读算例核验</h1><details class="mobile-toc"><summary>本篇小节</summary><ol><li><a href="#%E6%9D%A1%E4%BB%B6%E5%A4%8D%E6%A0%B8">条件复核</a></li><li><a href="#%E7%8B%AC%E7%AB%8B%E4%BB%A3%E5%85%A5%E6%A0%A1%E9%AA%8C">独立代入校验</a></li></ol></details>
+<p>覆盖按原有官方英文目标计数。每条有独立“LO 编号 · 具体问题”小节。下表在写入讲义时由 Python 对标出的数量从输入重新运算，按正文精度输出。百分率栏依公式是否乘 100 显示，金额与风险持有期见对应小节。</p>
+<p>N、Z、phi 分别为标准正态 CDF、分位、密度。bsm 的参数依次为现价、行权价、连续利率、股息率、波动、年期、是否 put；risky 是 Vasicek 坏年份的条件违约率，bcdf 为二项 CDF。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>教学位置</th>
+<th>可复核表达式</th>
+<th align="right">讲义所用结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-01">VRM-01 · 01</a></td>
+<td><code>100*sqrt((.5*.05)**2+(.5*.15)**2+2*.5**2*.05*.15*.2)</code></td>
+<td align="right">8.37</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-02">VRM-01 · 02</a></td>
+<td><code>200*(1-N(3))</code></td>
+<td align="right">0.27</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-04">VRM-01 · 04</a></td>
+<td><code>(.01*80+.04*20)/.05</code></td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-04">VRM-01 · 04</a></td>
+<td><code>(.01*200+.04*20)/.05</code></td>
+<td align="right">56</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-06">VRM-01 · 06</a></td>
+<td><code>100*.97**2</code></td>
+<td align="right">94.09</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-06">VRM-01 · 06</a></td>
+<td><code>100*(1-.97**2)</code></td>
+<td align="right">5.91</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-02.html#detail-03">VRM-02 · 03</a></td>
+<td><code>Z(.99)*48</code></td>
+<td align="right">111.66</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-02.html#detail-04">VRM-02 · 04</a></td>
+<td><code>Z(.99)*sqrt(7)</code></td>
+<td align="right">6.155</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-02.html#detail-07">VRM-02 · 07</a></td>
+<td><code>sqrt(19)</code></td>
+<td align="right">4.359</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-02">VRM-03 · 02</a></td>
+<td><code>3*(.9*.01**4+.1*.03**4)/(.9*.01**2+.1*.03**2)**2</code></td>
+<td align="right">8.33</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-03">VRM-03 · 03</a></td>
+<td><code>100*sqrt(.8*.03**2+.2*.01**2)</code></td>
+<td align="right">2.72</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-05">VRM-03 · 05</a></td>
+<td><code>100*sqrt(.94*.012**2+.06*.03**2)</code></td>
+<td align="right">1.376</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-06">VRM-03 · 06</a></td>
+<td><code>.000002+.08*.04**2+.9*.0001</code></td>
+<td align="right">0.000220</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-06">VRM-03 · 06</a></td>
+<td><code>100*sqrt(.000002+.08*.04**2+.9*.0001)</code></td>
+<td align="right">1.483</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-07">VRM-03 · 07</a></td>
+<td><code>.000002+.98*.00022</code></td>
+<td align="right">0.0002176</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-07">VRM-03 · 07</a></td>
+<td><code>1e6*Z(.99)*sqrt(.00022+.000002+.98*.00022)</code></td>
+<td align="right">48,665</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-09">VRM-03 · 09</a></td>
+<td><code>.000042/sqrt(.00013*.00018)</code></td>
+<td align="right">0.275</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-02">VRM-04 · 02</a></td>
+<td><code>100*.94*.08</code></td>
+<td align="right">7.52</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-02">VRM-04 · 02</a></td>
+<td><code>100*(1-.94*.92)</code></td>
+<td align="right">13.52</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-03">VRM-04 · 03</a></td>
+<td><code>100*(exp(-.03)-exp(-.11))</code></td>
+<td align="right">7.461</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-04">VRM-04 · 04</a></td>
+<td><code>120/1.05**2</code></td>
+<td align="right">108.84</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-08">VRM-04 · 08</a></td>
+<td><code>100*(.1*.02+.8*.1+.1)</code></td>
+<td align="right">18.2</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-05">VRM-06 · 05</a></td>
+<td><code>3*sqrt(80*.05*.95)</code></td>
+<td align="right">5.848</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-05">VRM-06 · 05</a></td>
+<td><code>bcdf(80,.05,6)</code></td>
+<td align="right">0.8947</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-05">VRM-06 · 05</a></td>
+<td><code>bcdf(80,.05,7)</code></td>
+<td align="right">0.9534</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-07">VRM-06 · 07</a></td>
+<td><code>100*risky(.01,.2,.99)</code></td>
+<td align="right">7.525</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-07">VRM-06 · 07</a></td>
+<td><code>5000*.5*(risky(.01,.2,.99)-.01)</code></td>
+<td align="right">163.13</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-08">VRM-06 · 08</a></td>
+<td><code>.1*104+.75*100+.13*85+.02*40</code></td>
+<td align="right">97.25</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-07.html#detail-09">VRM-07 · 09</a></td>
+<td><code>100*.02*(1/4)**1.5</code></td>
+<td align="right">0.25</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-01">VRM-09 · 01</a></td>
+<td><code>97/.9</code></td>
+<td align="right">107.78</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-03">VRM-09 · 03</a></td>
+<td><code>.06*97+1.06*92</code></td>
+<td align="right">103.34</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-03">VRM-09 · 03</a></td>
+<td><code>105-(.06*97+1.06*92)</code></td>
+<td align="right">1.66</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-05">VRM-09 · 05</a></td>
+<td><code>(3-4*106/104)/102</code></td>
+<td align="right">-0.010558</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-05">VRM-09 · 05</a></td>
+<td><code>99*(3-4*106/104)/102+96*106/104</code></td>
+<td align="right">96.8009</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-07">VRM-09 · 07</a></td>
+<td><code>100000*.06*31/360</code></td>
+<td align="right">516.67</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-07">VRM-09 · 07</a></td>
+<td><code>100000*.06*31/365</code></td>
+<td align="right">509.59</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-01">VRM-10 · 01</a></td>
+<td><code>100/1.06**3</code></td>
+<td align="right">83.9619</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-01">VRM-10 · 01</a></td>
+<td><code>100/1.005**36</code></td>
+<td align="right">83.5645</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-02">VRM-10 · 02</a></td>
+<td><code>1.02**-4</code></td>
+<td align="right">0.923845</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-03">VRM-10 · 03</a></td>
+<td><code>100*(.985/.965-1)/.5</code></td>
+<td align="right">4.1451</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-04">VRM-10 · 04</a></td>
+<td><code>100*(1-.93)/(.5*(.98+.955+.93))</code></td>
+<td align="right">4.8866</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-06">VRM-10 · 06</a></td>
+<td><code>8/1.04+108/1.04**2</code></td>
+<td align="right">107.54</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-06">VRM-10 · 06</a></td>
+<td><code>108/1.04</code></td>
+<td align="right">103.85</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-08">VRM-10 · 08</a></td>
+<td><code>100*(.98*.03+.95*.05)/(.98+.95)</code></td>
+<td align="right">3.9845</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-01">VRM-11 · 01</a></td>
+<td><code>100*(106.03/102-1)</code></td>
+<td align="right">3.951</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-01">VRM-11 · 01</a></td>
+<td><code>100*((106.03-.2)/102.1-1)</code></td>
+<td align="right">3.653</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-03">VRM-11 · 03</a></td>
+<td><code>3/1.04+103/1.04**2</code></td>
+<td align="right">98.1139</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-04">VRM-11 · 04</a></td>
+<td><code>100*((5+sqrt(25+4*95*105))/190-1)</code></td>
+<td align="right">7.7960</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-05">VRM-11 · 05</a></td>
+<td><code>10*(1-1.05**-4)/.05</code></td>
+<td align="right">35.460</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-07">VRM-11 · 07</a></td>
+<td><code>100*(1/sqrt(.9)-1)</code></td>
+<td align="right">5.409</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-07">VRM-11 · 07</a></td>
+<td><code>100*((10+sqrt(100+4*108.8*110))/(2*108.8)-1)</code></td>
+<td align="right">5.251</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-09">VRM-11 · 09</a></td>
+<td><code>100/1.06**2</code></td>
+<td align="right">89.000</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-09">VRM-11 · 09</a></td>
+<td><code>100/1.03-100/1.06**2</code></td>
+<td align="right">8.088</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-09">VRM-11 · 09</a></td>
+<td><code>100/(1.06**2/1.03)-100/1.06**2</code></td>
+<td align="right">2.670</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-03">VRM-12 · 03</a></td>
+<td><code>12000/560</code></td>
+<td align="right">21.4286</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-09">VRM-12 · 09</a></td>
+<td><code>100*.5*(53.5-44)*.02**2</code></td>
+<td align="right">0.190</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-13.html#detail-04">VRM-13 · 04</a></td>
+<td><code>-440/28</code></td>
+<td align="right">-15.714</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-13.html#detail-04">VRM-13 · 04</a></td>
+<td><code>-100+6*440/28</code></td>
+<td align="right">-5.714</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-13.html#detail-05">VRM-13 · 05</a></td>
+<td><code>sqrt(92500)</code></td>
+<td align="right">304.14</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td><code>.625*20/1.05</code></td>
+<td align="right">11.9048</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td><code>.375*20/1.05</code></td>
+<td align="right">7.1429</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td><code>(.625*4+.375*36)/1.05</code></td>
+<td align="right">15.2381</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td><code>(.625*(.375*4/1.05)+.375*((.625*4+.375*36)/1.05))/1.05</code></td>
+<td align="right">6.2925</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td><code>(.625*(.375*4/1.05)+.375*20)/1.05</code></td>
+<td align="right">7.9932</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td><code>44*.625**2/1.05**2</code></td>
+<td align="right">15.5896</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-02">VRM-14 · 02</a></td>
+<td><code>exp(.15)</code></td>
+<td align="right">1.1618</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-02">VRM-14 · 02</a></td>
+<td><code>exp(-.15)</code></td>
+<td align="right">0.8607</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-04">VRM-14 · 04</a></td>
+<td><code>60/1.05</code></td>
+<td align="right">57.1429</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-01">VRM-15 · 01</a></td>
+<td><code>100*(exp(.08)-1)</code></td>
+<td align="right">8.329</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-02">VRM-15 · 02</a></td>
+<td><code>100*sqrt(2)*log(1.05)</code></td>
+<td align="right">6.900</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-02">VRM-15 · 02</a></td>
+<td><code>100*sqrt(504)*log(1.05)</code></td>
+<td align="right">109.53</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-04">VRM-15 · 04</a></td>
+<td><code>bsm(100,100,0,0,.4,1)</code></td>
+<td align="right">15.8519</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-05">VRM-15 · 05</a></td>
+<td><code>bsm(100,100,0,0,.3,1)</code></td>
+<td align="right">11.9235</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-05">VRM-15 · 05</a></td>
+<td><code>bsm(100,100,0,0,.5,1)</code></td>
+<td align="right">19.7413</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-07">VRM-15 · 07</a></td>
+<td><code>bsm(100,100,.04,.01,.2,1)</code></td>
+<td align="right">9.3197</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-07">VRM-15 · 07</a></td>
+<td><code>bsm(1,1,.04,.01,.2,1)</code></td>
+<td align="right">0.09320</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-07">VRM-15 · 07</a></td>
+<td><code>100*exp(-.04)*(N(.1)-N(-.1))</code></td>
+<td align="right">7.6532</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-08">VRM-15 · 08</a></td>
+<td><code>.8*bsm(100,100,0,0,.4,1)</code></td>
+<td align="right">12.6816</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-08">VRM-15 · 08</a></td>
+<td><code>200000*.8*bsm(100,100,0,0,.4,1)</code></td>
+<td align="right">2,536,311</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-08">VRM-15 · 08</a></td>
+<td><code>.25*.8*bsm(100,100,0,0,.4,1)</code></td>
+<td align="right">3.1704</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-03">VRM-16 · 03</a></td>
+<td><code>exp(-.03)*N(.1)</code></td>
+<td align="right">0.52387</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-03">VRM-16 · 03</a></td>
+<td><code>exp(-.03)*(N(.1)-1)</code></td>
+<td align="right">-0.44657</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-05">VRM-16 · 05</a></td>
+<td><code>exp(-.03)*phi(.1)/20</code></td>
+<td align="right">0.019261</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-05">VRM-16 · 05</a></td>
+<td><code>100*exp(-.03)*phi(.1)</code></td>
+<td align="right">38.5221</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-05">VRM-16 · 05</a></td>
+<td><code>exp(-.03)*phi(.1)</code></td>
+<td align="right">0.3852</td>
+</tr>
+</tbody></table></div>
+<h2 id="条件复核">条件复核</h2>
+<p>离散尾部以概率质量分配，概率区间使用先活到区间开端的生存条件。利率、收益、贴现和 DV01 依题中报价单位处理。期权例给出行权式、股息形式、合约乘数及交易方向，树上先比较继续持有价值与立即行权价值。情境数值是教学设定；政策与模型的来源见<a href="../07_Sources/VRM.html">分区记录</a>。</p>
+<p>本次补充查阅（2026-12-04）：Basel Committee《Stress testing principles》（2018）官方发布页及《Basel III: Finalising post-crisis reforms》（2017）发布页用于区分指导原则与历史资本改革；美国财政部 TreasuryDirect《STRIPS》核对拆分与合并机制；Back、Liu、Loewenstein 在线教学稿第 9 章核对 BSM 中股息与 Greek 的口径。<a href="https://www.bis.org/publications/201810-guidelines-stress-testing-principles">Basel 原则</a> · <a href="https://www.bis.org/publications/201712-standards-basel-iii-finalising-post-crisis-reforms">Basel 资本改革</a> · <a href="https://www.treasurydirect.gov/marketable-securities/strips/">美国财政部</a> · <a href="https://book.derivative-securities.org/Chapter_BlackScholes.html">BSM</a></p>
+<h2 id="独立代入校验">独立代入校验</h2>
+<p>全区 16 篇、130 条顶层 LO。上表含 85 处由程序直接计算并填入正文的数值。下表另外对典型题的分子、分母、对冲方向、临界概率及部分结果作 35 项独立数值断言。相同案例可有多项校验；这些数目不代表独立试题数。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>所在 LO</th>
+<th>核对项目</th>
+<th>独立代入</th>
+<th align="right">预期结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-04">VRM-01 · 04</a></td>
+<td>离散 ES</td>
+<td><code>(.01*80+.04*20)/.05</code></td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-04">VRM-01 · 04</a></td>
+<td>加重极尾</td>
+<td><code>(.01*200+.04*20)/.05</code></td>
+<td align="right">56</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-01.html#detail-06">VRM-01 · 06</a></td>
+<td>单户零损概率乘积</td>
+<td><code>.97**2</code></td>
+<td align="right">0.9409</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-02.html#detail-03">VRM-02 · 03</a></td>
+<td>金额波动</td>
+<td><code>100*.4*80*.015</code></td>
+<td align="right">48</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-02.html#detail-04">VRM-02 · 04</a></td>
+<td>反向头寸方差</td>
+<td><code>3**2+2**2-2*3*2*.5</code></td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-06">VRM-03 · 06</a></td>
+<td>方差递推</td>
+<td><code>.000002+.08*.04**2+.90*.0001</code></td>
+<td align="right">0.00022</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-03.html#detail-09">VRM-03 · 09</a></td>
+<td>新协方差</td>
+<td><code>.9*(-.00002)+.1*.02*.03</code></td>
+<td align="right">4.2e-05</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-08">VRM-04 · 08</a></td>
+<td>两年未违约 B 档概率</td>
+<td><code>.1*.06+.8*.8</code></td>
+<td align="right">0.646</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-04.html#detail-08">VRM-04 · 08</a></td>
+<td>三年存活</td>
+<td><code>1-(.172*.02+.646*.10+.182)</code></td>
+<td align="right">0.74996</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-05.html#detail-02">VRM-05 · 02</a></td>
+<td>综合评分 A 的两组数</td>
+<td><code>(.8*20+.2*80)+(.2*20+.8*80)</code></td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-05.html#detail-06">VRM-05 · 06</a></td>
+<td>CDS 减现券利差，bp</td>
+<td><code>210-250</code></td>
+<td align="right">-40</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-03">VRM-06 · 03</a></td>
+<td>EL，万</td>
+<td><code>120*.45*.025</code></td>
+<td align="right">1.35</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-04">VRM-06 · 04</a></td>
+<td>标准差口径 UL，万</td>
+<td><code>100*sqrt(.02*.98)</code></td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-06.html#detail-09">VRM-06 · 09</a></td>
+<td>Euler 分量之和</td>
+<td><code>9/5+16/5</code></td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-07.html#detail-03">VRM-07 · 03</a></td>
+<td>ORC，十亿</td>
+<td><code>(1*.12+.2*.15)*1.1</code></td>
+<td align="right">0.165</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-07.html#detail-04">VRM-07 · 04</a></td>
+<td>复合 Poisson 均值，万</td>
+<td><code>2*(.75*1+.25*5)</code></td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-07.html#detail-04">VRM-07 · 04</a></td>
+<td>复合 Poisson 方差，万元平方</td>
+<td><code>2*(.75*1**2+.25*5**2)</code></td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-08.html#detail-05">VRM-08 · 05</a></td>
+<td>反向现金门槛，百万</td>
+<td><code>8/1.25</code></td>
+<td align="right">6.4</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-09.html#detail-03">VRM-09 · 03</a></td>
+<td>复制成本</td>
+<td><code>(.06*97+1.06*92)</code></td>
+<td align="right">103.34</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-10.html#detail-07">VRM-10 · 07</a></td>
+<td>斜率组合金额损益</td>
+<td><code>250*8-250*2</code></td>
+<td align="right">1500</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-06">VRM-11 · 06</a></td>
+<td>曲线含息定价</td>
+<td><code>4*.98+104*.9</code></td>
+<td align="right">97.52</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-11.html#detail-08">VRM-11 · 08</a></td>
+<td>损益归因合计</td>
+<td><code>2-1.6-1.3</code></td>
+<td align="right">-0.9</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-02">VRM-12 · 02</a></td>
+<td>每 100 面值 DV01</td>
+<td><code>(100.505-99.505)/20</code></td>
+<td align="right">0.05</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-04">VRM-12 · 04</a></td>
+<td>中心差分有效久期</td>
+<td><code>(100.505-99.505)/(2*.001*100)</code></td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-06">VRM-12 · 06</a></td>
+<td>中心差分凸性</td>
+<td><code>(100.505+99.505-200)/(100*.001**2)</code></td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-08">VRM-12 · 08</a></td>
+<td>配对后金额久期</td>
+<td><code>100+4*(-15)+8*(-5)</code></td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-12.html#detail-08">VRM-12 · 08</a></td>
+<td>配对后金额凸性</td>
+<td><code>700+20*(-15)+80*(-5)</code></td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-13.html#detail-04">VRM-13 · 04</a></td>
+<td>取整后十年 KR01</td>
+<td><code>100-6*1-16*6</code></td>
+<td align="right">-2</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-13.html#detail-05">VRM-13 · 05</a></td>
+<td>PCA 旋转后的方差</td>
+<td><code>8*(150/sqrt(2))**2+2*(50/sqrt(2))**2</code></td>
+<td align="right">92500</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-14.html#detail-01">VRM-14 · 01</a></td>
+<td>树上概率</td>
+<td><code>(1.05-.8)/(1.2-.8)</code></td>
+<td align="right">0.625</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-15.html#detail-08">VRM-15 · 08</a></td>
+<td>稀释系数</td>
+<td><code>80/(80+20)</code></td>
+<td align="right">0.8</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-04">VRM-16 · 04</a></td>
+<td>调仓股数</td>
+<td><code>30*100*(.68-.55)</code></td>
+<td align="right">390</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-06">VRM-16 · 06</a></td>
+<td>新 delta</td>
+<td><code>-300-3000*.60</code></td>
+<td align="right">-2100</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-08">VRM-16 · 08</a></td>
+<td>组合 vega 每个百分点</td>
+<td><code>(200*15-100*12)*.01</code></td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/VRM-16.html#detail-09">VRM-16 · 09</a></td>
+<td>减持股数</td>
+<td><code>(.75-.30)</code></td>
+<td align="right">0.45</td>
+</tr>
+</tbody></table></div>
+<p>监管口径复核使用了 Basel RMA30 的第 30.13 条（银行董事会监督职责）及 OPE25.2、25.3、25.7（资本、BI 构成和边际系数）。内容按所引版本作为教学说明。<a href="https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/rma/30">RMA30</a> · <a href="https://www.bis.org/committees/bcbs/basel-framework/standard/ope?allChapters=true">OPE</a></p>
+<footer class="page-foot"><a href="../../08_Quality_Checks/Deep-VRM.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article><nav class="toc" aria-label="本篇小节"><p>本篇小节</p><ol><li><a href="#%E6%9D%A1%E4%BB%B6%E5%A4%8D%E6%A0%B8">条件复核</a></li><li><a href="#%E7%8B%AC%E7%AB%8B%E4%BB%A3%E5%85%A5%E6%A0%A1%E9%AA%8C">独立代入校验</a></li></ol></nav></main></body></html>

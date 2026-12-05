@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Concept Comparison Sheets · 同一笔交易，问题改在哪里？ · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="Comparisons"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="Glossary.html">术语</a><a href="Formulas.html">公式</a></nav></div></header><main class="shell"><article id="lesson"><h1>Concept Comparison Sheets · 同一笔交易，问题改在哪里？</h1><details class="mobile-toc"><summary>本篇小节</summary><ol><li><a href="#%E7%8E%B0%E9%87%91%E6%B5%81%E4%B8%8E%E6%8A%A5%E4%BB%B7">现金流与报价</a></li><li><a href="#%E9%A3%8E%E9%99%A9%E6%B2%BB%E7%90%86%E4%B8%8E%E7%BB%A9%E6%95%88">风险、治理与绩效</a></li><li><a href="#%E4%BB%8E%E7%BB%9F%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%BF%BB%E8%AF%91%E5%9B%9E%E9%87%91%E8%9E%8D%E9%97%AE%E9%A2%98">从统计语言翻译回金融问题</a></li><li><a href="#%E5%90%88%E7%BA%A6%E6%9D%A1%E6%AC%BE%E5%86%B3%E5%AE%9A%E8%B0%81%E5%9C%A8%E4%BD%95%E6%97%B6%E4%BB%98%E9%92%B1">合约条款决定谁在何时付钱</a></li><li><a href="#%E5%90%8C%E4%B8%80%E4%B8%AA%E5%A4%B4%E5%AF%B8%E5%9B%9B%E7%A7%8D%E9%A3%8E%E9%99%A9%E5%88%BB%E5%BA%A6">同一个头寸，四种风险刻度</a></li><li><a href="#%E6%94%B9%E5%8F%98%E4%B8%80%E4%B8%AA%E6%9D%A1%E4%BB%B6%E7%9A%84%E5%85%AD%E7%BB%84%E9%A2%98">改变一个条件的六组题</a></li></ol></details>
+<p>当两个词看起来都像题目的答案，先写下各自需要的观察者、日期、单位和分母。本页的配对例子可按主题独立阅读。除专门注明的利息、费用或风险外，数值均为教学设定。</p>
+<p><a href="#cash">现金流与报价</a> · <a href="#risk">风险与绩效</a> · <a href="#stats">统计与模型</a> · <a href="#products">衍生品与债券</a> · <a href="#valuation">估值与损失</a> · <a href="#contrast-cases">改变一个条件的六组题</a></p>
+<p><a id="cash"></a></p>
+<h2 id="现金流与报价">现金流与报价</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>两种口径</th>
+<th>代入同一个场景</th>
+<th>判断时先找什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Asset vs liability</strong></td>
+<td>客户存入 100 元，客户有权取回 100 元，银行按存款条款承担偿付义务。</td>
+<td>先写观察者；同一张借据可以出现在双方报表的两侧。<a href="../01_Finance_Foundations/01.html">资产负债表</a></td>
+</tr>
+<tr>
+<td><strong>Cash flow vs accounting profit</strong></td>
+<td>当月提供服务并确认收入 80 元，约定次月才收款。本月应收款增加，服务对应的当月收款为零。净利润还要扣相关费用。</td>
+<td>分别圈出收入确认日与实际收付日。还本金也会产生现金流，其金额并非当期利息费用。<a href="../01_Finance_Foundations/01.html">现金流与利润</a></td>
+</tr>
+<tr>
+<td><strong>Nominal vs effective vs continuously compounded rate</strong></td>
+<td>年名义利率 10% 按半年复利，100 元变 110.25 元。等值年有效利率是 10.25%，连续年率约 9.7580%。</td>
+<td>统一到相同终点的增长倍数，再换报价。连续年率取 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>1.1025</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\ln(1.1025)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mop">ln</span><span class="mopen">(</span><span class="mord">1.1025</span><span class="mclose">)</span></span></span></span></span>。<a href="../02_Core_Readings/FMP-16.html#lo-02">计息</a></td>
+</tr>
+<tr>
+<td><strong>Simple vs log return</strong></td>
+<td>100 先涨到 120，再跌回 100。两期简单收益 20%、−16.67%，增长倍数相乘为 1；两期对数收益等量反号。</td>
+<td>一期合并资产时简单收益可按期初市值权重加总；同一资产跨期时对数收益可加。<a href="../02_Core_Readings/QA-12.html#lo-01">收益换算</a></td>
+</tr>
+<tr>
+<td><strong>Coupon rate vs current yield vs YTM</strong></td>
+<td>一年后还本金 100 并付票息 5，今天全价 98。年票息率 5%，当前收益率 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi mathvariant="normal">/</mi><mn>98</mn><mo>=</mo><mn>5.102</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">5/98=5.102\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">5/98</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">5.102%</span></span></span></span></span>，到期收益率 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>105</mn><mi mathvariant="normal">/</mi><mn>98</mn><mo>−</mo><mn>1</mn><mo>=</mo><mn>7.143</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">105/98-1=7.143\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">105/98</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">7.143%</span></span></span></span></span>。</td>
+<td>看分母用面值还是市价、是否把还本价差也计入，明确到期兑付与持有期条件。<a href="../02_Core_Readings/VRM-11.html#lo-04">债券收益率</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="risk"></a></p>
+<h2 id="风险治理与绩效">风险、治理与绩效</h2>
+<p><strong>Market liquidity、funding liquidity 与 solvency。</strong> 一笔账面价值 102 的长债明天只能紧急卖得 96，这是变现折价。若银行明天须偿还 100 且手中没有现金，随即出现 4 的资金缺口。能否偿付全部债务还要看其余资产、负债及未来可取得的资金。三种判断分别要报价与深度、到期日和资金来源、资产负债的经济价值。<a href="../02_Core_Readings/FRM-01.html#lo-05">流动性与风险渠道</a></p>
+<p><strong>Expected loss、unexpected loss 与 economic capital。</strong> 单笔贷款有 5% 机会亏 100，其他情况亏 0。均值 EL 为 5；若 UL 定为标准差，等于 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><msqrt><mrow><mn>.05</mn><mo stretchy="false">(</mo><mn>.95</mn><mo stretchy="false">)</mo></mrow></msqrt><mo>=</mo><mn>21.79</mn></mrow><annotation encoding="application/x-tex">100\sqrt{.05(.95)}=21.79</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.24em;vertical-align:-0.305em;"></span><span class="mord">100</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.935em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord">.05</span><span class="mopen">(</span><span class="mord">.95</span><span class="mclose">)</span></span></span><span style="top:-2.895em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg xmlns="http://www.w3.org/2000/svg" width="400em" height="1.28em" viewBox="0 0 400000 1296" preserveAspectRatio="xMinYMin slice"><path d="M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z"/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.305em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">21.79</span></span></span></span></span>；若在平均损失已覆盖的条件下将经济资本定义为 99% 左分位减 EL，则为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>95</mn></mrow><annotation encoding="application/x-tex">100-5=95</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">100</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">95</span></span></span></span></span>。题面必须给出期限、置信度及 UL 的口径。<a href="../02_Core_Readings/VRM-06.html#lo-04">信用资本</a></p>
+<p><strong>Risk appetite、limit 与 capacity。</strong> 资本与流动性允许承受的上限属于 capacity。董事会为取得相应回报愿接受何种风险、多少风险，是 appetite。将其落实为“当交易台一日 VaR 超过 300 万，即向风险经理升级”，其中 300 万是可监控的 limit。一次指标超限触发应对程序，未必已经产生同额实际亏损。<a href="../02_Core_Readings/FRM-02.html#lo-02">风险偏好</a> · <a href="../02_Core_Readings/FRM-02.html#lo-05">限额工具</a></p>
+<p><strong>Sharpe、Treynor 与 information ratio。</strong> 某基金年回报 9%、无风险率 3%、波动率 12%、市场 beta 为 0.75，基准收益 7%、tracking error 为 4%。同一基金的 Sharpe 为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi mathvariant="normal">%</mi><mi mathvariant="normal">/</mi><mn>12</mn><mi mathvariant="normal">%</mi><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">6\%/12\%=0.50</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">6%/12%</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.50</span></span></span></span></span>，Treynor 为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>6</mn><mi mathvariant="normal">%</mi><mi mathvariant="normal">/</mi><mn>.75</mn><mo>=</mo><mn>8</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">6\%/.75=8\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">6%/.75</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">8%</span></span></span></span></span> 每单位 beta，information ratio 为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi mathvariant="normal">%</mi><mi mathvariant="normal">/</mi><mn>4</mn><mi mathvariant="normal">%</mi><mo>=</mo><mn>0.50</mn></mrow><annotation encoding="application/x-tex">2\%/4\%=0.50</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2%/4%</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">0.50</span></span></span></span></span>。前两项采用无风险基准，第三项以指定组合为比较对象。两项比率即使恰好数值相同，承担的风险可以很不同。<a href="../02_Core_Readings/FRM-05.html#lo-07">风险调整绩效</a></p>
+<p><strong>CML vs SML。</strong> CML 横轴为<strong>总标准差</strong>，适用于市场组合与无风险资产张成的有效组合；SML 横轴为<strong>市场 beta</strong>，在 CAPM 均衡下可为单一证券定所需收益。两只证券有相同 beta，其中一只还有大量可分散的公司特有风险，SML 给出的必要回报相同，不能因此把它们放在 CML 的同一点。<a href="../02_Core_Readings/FRM-05.html#lo-04">CAPM 的两条线</a></p>
+<p><a id="stats"></a></p>
+<h2 id="从统计语言翻译回金融问题">从统计语言翻译回金融问题</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>配对</th>
+<th>改变条件后的判断</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Independence vs zero correlation</strong></td>
+<td>若标准正态 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span></span></span></span></span> 表示市场冲击，<span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msup><mi>X</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">Y=X^2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8141em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.07847em;">X</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span> 表示冲击强度，则相关为零，因为奇数阶矩为零；知道 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>X</mi></mrow><annotation encoding="application/x-tex">X</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">X</span></span></span></span></span> 后却可确定 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi></mrow><annotation encoding="application/x-tex">Y</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.22222em;">Y</span></span></span></span></span>。对线性组合，零协方差足以去掉方差交叉项。推断联合尾部仍需更多信息。</td>
+<td><a href="../02_Core_Readings/QA-04.html#lo-05">联合分布</a></td>
+</tr>
+<tr>
+<td><strong>Standard deviation vs standard error</strong></td>
+<td>100 个独立同分布交易日，日波动率估为 2%。样本均值的 SE 约 0.2%，明天日收益的标准差仍约 2%。序列自相关会改变均值 SE。</td>
+<td><a href="../02_Core_Readings/QA-05.html#lo-07">样本均值</a></td>
+</tr>
+<tr>
+<td><strong>Confidence interval vs prediction interval</strong></td>
+<td>“信用利差为同一客户类型预测的平均值”只需考虑回归均值的不确定性；“下一笔贷款的实际利差”还要计入个体创新，同置信度下通常更宽。</td>
+<td><a href="../02_Core_Readings/QA-11.html#lo-07">趋势与区间</a></td>
+</tr>
+<tr>
+<td><strong>Conditional probability vs reverse conditional probability</strong></td>
+<td>企业中 2% 会违约，80% 的违约企业收到预警，正常企业有 10% 收到预警。预警后的违约概率为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>.02</mn><mo stretchy="false">(</mo><mn>.8</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mo stretchy="false">[</mo><mn>.02</mn><mo stretchy="false">(</mo><mn>.8</mn><mo stretchy="false">)</mo><mo>+</mo><mn>.98</mn><mo stretchy="false">(</mo><mn>.1</mn><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>=</mo><mn>14.04</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">.02(.8)/[.02(.8)+.98(.1)]=14.04\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">.02</span><span class="mopen">(</span><span class="mord">.8</span><span class="mclose">)</span><span class="mord">/</span><span class="mopen">[</span><span class="mord">.02</span><span class="mopen">(</span><span class="mord">.8</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">.98</span><span class="mopen">(</span><span class="mord">.1</span><span class="mclose">)]</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">14.04%</span></span></span></span></span>。两个条件反过来便换了分母。</td>
+<td><a href="../02_Core_Readings/QA-01.html#lo-07">Bayes</a></td>
+</tr>
+<tr>
+<td><strong>p-value vs size vs power</strong></td>
+<td>在预设双侧检验得到 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>=</mo><mn>.03</mn></mrow><annotation encoding="application/x-tex">p=.03</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">.03</span></span></span></span></span>，5% 水平可拒绝零假设。size 描述零假设下的拒真频率；power 描述在某个具体备择下的拒绝概率，计算它还需备择效应和样本设计。</td>
+<td><a href="../02_Core_Readings/QA-06.html#lo-03">错误类型</a> · <a href="../02_Core_Readings/QA-06.html#lo-05">p 值</a></td>
+</tr>
+<tr>
+<td><strong>Stationary AR vs random walk</strong></td>
+<td>当前利差比均值高 2 个百分点。若平稳 AR(1) 系数为 .5，两期后期望偏离降至 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>.5</mn><mn>2</mn></msup><mo stretchy="false">(</mo><mn>2</mn><mo stretchy="false">)</mo><mo>=</mo><mn>.5</mn></mrow><annotation encoding="application/x-tex">.5^2(2)=.5</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0641em;vertical-align:-0.25em;"></span><span class="mord">.</span><span class="mord"><span class="mord">5</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mopen">(</span><span class="mord">2</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">.5</span></span></span></span></span> 个百分点。若为无漂移随机游走，两期点预测仍处当前水平，预测误差随期限增加。</td>
+<td><a href="../02_Core_Readings/QA-10.html#lo-12">AR 预测</a> · <a href="../02_Core_Readings/QA-11.html#lo-03">单位根</a></td>
+</tr>
+<tr>
+<td><strong>Historical simulation vs Monte Carlo vs bootstrap</strong></td>
+<td>历史模拟把每个历史联合冲击施加于今日仓位；参数化 Monte Carlo 可从已设分布产生历史之外的新冲击；非参数 bootstrap 用已有观察有放回地重抽样，常估统计量的误差。先辨别要估损失分布还是估计误差。</td>
+<td><a href="../02_Core_Readings/VRM-02.html#lo-06">VaR 方法</a> · <a href="../02_Core_Readings/QA-13.html#lo-04">bootstrap</a></td>
+</tr>
+<tr>
+<td><strong>Precision vs recall</strong></td>
+<td>标了 20 个疑似违约者，其中 8 个实际违约；实际违约共 10 个。Precision 为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi mathvariant="normal">/</mi><mn>20</mn><mo>=</mo><mn>40</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">8/20=40\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">8/20</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">40%</span></span></span></span></span>，recall 为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mi mathvariant="normal">/</mi><mn>10</mn><mo>=</mo><mn>80</mn><mi mathvariant="normal">%</mi></mrow><annotation encoding="application/x-tex">8/10=80\%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">8/10</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8056em;vertical-align:-0.0556em;"></span><span class="mord">80%</span></span></span></span></span>。提高预警阈值会改变两个分母的构成与漏报成本。</td>
+<td><a href="../02_Core_Readings/QA-15.html#lo-09">分类决策</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="products"></a></p>
+<h2 id="合约条款决定谁在何时付钱">合约条款决定谁在何时付钱</h2>
+<p><strong>Payoff vs profit；exercise vs profitability。</strong> 买入执行价 50 的 call，权利金 3，到期股价 52。到期支付为 2，忽略融资费用净利润为 −1。到期行权取得 2 优于放弃，但整笔交易仍亏钱。同理，“实值”是标的相对行权价的位置，盈亏平衡还要计入权利金。<a href="../02_Core_Readings/FMP-12.html#lo-02">期权现金流</a></p>
+<p><strong>Forward price vs forward value；forward vs futures。</strong> 旧远期约定按 100 买货，今天新开同日到期远期的公平交割价为 106，到期贴现因子 0.98。旧多头的价值为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.98</mn><mo stretchy="false">(</mo><mn>106</mn><mo>−</mo><mn>100</mn><mo stretchy="false">)</mo><mo>=</mo><mn>5.88</mn></mrow><annotation encoding="application/x-tex">0.98(106-100)=5.88</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.98</span><span class="mopen">(</span><span class="mord">106</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">100</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5.88</span></span></span></span></span> 元/单位；新合约公平成立时的价值为零。相同标的和终点的一份期货还涉及逐日结算，不能用到期日净额代替持有期间的现金需求。<a href="../02_Core_Readings/FMP-10.html#lo-05">远期价值</a> · <a href="../02_Core_Readings/FMP-07.html#lo-06">逐日结算</a></p>
+<p><strong>Initial margin vs variation margin。</strong> 会员持有一份期货，今日结算损失 2,000 元，VM 将这次价格变动结算。若会员随后违约，平仓之前仍有市场波动，IM 为这段潜在变化提供缓冲。评估短期资金需求时，既要看能否拿出初始担保，又要看是否能在压力日交付变动保证金。<a href="../02_Core_Readings/FMP-06.html#lo-05">中央清算</a></p>
+<p><strong>Short hedge vs long hedge。</strong> 三个月后已有货物要出售，怕价格下跌，可卖期货；三个月后需要采购，怕价格上涨，可买期货。若商品、数量、地点或日期不同，基差变化会产生剩余风险。先按企业原始现金流判断惧怕哪一边，再选合约方向。<a href="../02_Core_Readings/FMP-08.html#lo-03">套保方向与基差</a></p>
+<p><strong>Spot rate、forward rate 与 par rate。</strong> 一个两年期零息债只在两年后付 100，可用两年 spot rate 折现。今天锁定从第一年末到第二年末的借款，可由两个期限的贴现因子算 forward rate；一年末与两年末均付息且按面值发行的债，需要使全部现金流现值合计为面值的 par coupon。曲线有斜率时三个报价通常不同。<a href="../02_Core_Readings/VRM-10.html#lo-03">即期、远期与平价曲线</a></p>
+<p><strong>Clean vs dirty；price vs yield。</strong> 净价 99.40、应计利息 0.60，结算全价为每百元面值 100。用承诺现金流反算到期收益率时，应让其现值匹配全价并采用结算日后的准确付息年分数。下一日即使挂牌净价相同，应计利息的增长也会改变全价。<a href="../02_Core_Readings/VRM-09.html#lo-06">结算日</a></p>
+<p><a id="valuation"></a></p>
+<h2 id="同一个头寸四种风险刻度">同一个头寸，四种风险刻度</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>对照</th>
+<th>放入一笔头寸后如何解释</th>
+<th>算例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>VaR vs ES</strong></td>
+<td>一日损失取 0、10、50 万元，概率为 95%、4%、1%。99% 左分位等于 10 万，最坏 1% 全部亏 50 万，因此 ES 为 50 万。若阈值处概率有并列，应只取使尾部概率凑够的份额。</td>
+<td><a href="../02_Core_Readings/VRM-01.html#lo-04">分位与尾均值</a></td>
+</tr>
+<tr>
+<td><strong>PD vs LGD vs EAD</strong></td>
+<td>违约概率 2%，违约时敞口固定为 100 万、回收 40%。违约时亏 60 万，平均损失为 1.2 万。若违约、敞口和回收率相关，简单相乘要换成对违约时条件损失求期望。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-03">条件损失</a></td>
+</tr>
+<tr>
+<td><strong>Macaulay vs modified vs effective duration</strong></td>
+<td>面值 100 的两年零息债在年有效收益率 5% 时，全部现金流在第 2 年，Macaulay 为 2 年，modified 为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi mathvariant="normal">/</mi><mn>1.05</mn><mo>=</mo><mn>1.9048</mn></mrow><annotation encoding="application/x-tex">2/1.05=1.9048</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2/1.05</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">1.9048</span></span></span></span></span>。若债券可赎回，估 effective duration 应在上下冲击后重新评估提前还款或赎回，现金流形状可能改变。</td>
+<td><a href="../02_Core_Readings/FMP-16.html#lo-05">固定现金流久期</a> · <a href="../02_Core_Readings/VRM-12.html#lo-04">重估久期</a></td>
+</tr>
+<tr>
+<td><strong>DV01 vs KR01</strong></td>
+<td>若短端、长端节点分别为 +200、−200 元/bp，且节点冲击相加恢复平移，总 DV01 近似为零。短端独升 1 bp 仍会亏约 200 元。正号在此表示利率上升造成的损失。</td>
+<td><a href="../02_Core_Readings/VRM-13.html#lo-02">节点风险</a></td>
+</tr>
+<tr>
+<td><strong>Physical vs risk-neutral probability</strong></td>
+<td>在 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>100</mn><mo separator="true">,</mo><mi>u</mi><mo>=</mo><mn>1.2</mn><mo separator="true">,</mo><mi>d</mi><mo>=</mo><mn>.8</mn></mrow><annotation encoding="application/x-tex">S=100,u=1.2,d=.8</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">100</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">u</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">1.2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">.8</span></span></span></span></span>、一期无风险增长 1.05 的无股息树中，无套利定价权重 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mn>1.05</mn><mo>−</mo><mn>.8</mn><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mo stretchy="false">(</mo><mn>1.2</mn><mo>−</mo><mn>.8</mn><mo stretchy="false">)</mo><mo>=</mo><mn>.625</mn></mrow><annotation encoding="application/x-tex">(1.05-.8)/(1.2-.8)=.625</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord">1.05</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">.8</span><span class="mclose">)</span><span class="mord">/</span><span class="mopen">(</span><span class="mord">1.2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">.8</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">.625</span></span></span></span></span>。预测实际亏损频率则还需现实世界的概率依据。</td>
+<td><a href="../02_Core_Readings/VRM-14.html#lo-01">二叉树复制</a></td>
+</tr>
+<tr>
+<td><strong>Historical vs implied volatility</strong></td>
+<td>历史收盘回报可得到一段已实现样本波动率；同资产同一交易日，给定特定期权报价与模型可反求对应的未来期权隐含波动率。比较两者要统一期限、年化和标的定义，并考虑模型与风险溢价。</td>
+<td><a href="../02_Core_Readings/VRM-15.html#lo-05">BSM 反推</a></td>
+</tr>
+<tr>
+<td><strong>Delta vs gamma vs vega</strong></td>
+<td>股票可调 delta，但自身 gamma 和 vega 都为零。卖出一份 call 后买股票做成 delta 中性，股价移动会令 delta 再变，波动率额外上升也可造成损失。Vega 按“每 1.00”报价时，波动率从 20% 升至 21% 应乘 0.01。</td>
+<td><a href="../02_Core_Readings/VRM-16.html#lo-05">局部敏感度</a></td>
+</tr>
+<tr>
+<td><strong>Stress test vs reverse stress test</strong></td>
+<td>正向问“收益率上升 200 bp 后资本剩多少”；反向先指定失败条件，如“可用现金为零”，再找可能触发它的提款、抵押品追加和资产折价组合。两种都依赖场景与可执行行动。</td>
+<td><a href="../02_Core_Readings/VRM-08.html#lo-05">情景方向</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="contrast-cases"></a></p>
+<h2 id="改变一个条件的六组题">改变一个条件的六组题</h2>
+<p>可以先遮住“判断”一栏。两边沿用同一组输入，只改题目问的量或其中一项条件。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>要分清的概念</th>
+<th>题设中的变化</th>
+<th>判断与完整演算</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>现金缺口与去杠杆出售额</strong></td>
+<td>资产现值 98，原负债 95，折扣 15%。同样要满足续借条款，一次从外部调入现金，一次只能卖掉原抵押物还款。</td>
+<td>直接还钱需 11.7；卖抵押物还款则须卖 78。每卖 1 单位同时放弃 0.85 单位融资能力。<a href="../02_Core_Readings/FRM-10.html#detail-05">追踪出售前后资产与负债</a></td>
+</tr>
+<tr>
+<td><strong>资本回报与经济利润</strong></td>
+<td>一笔业务年净收入 0.8 万，占资本 12 万，资本年门槛 8%。分别问是否有正回报、是否补偿资本成本。</td>
+<td>资本回报约 6.67%，收入为正。扣除 0.96 万资本成本后，经济利润为 −0.16 万。<a href="../02_Core_Readings/FRM-01.html#detail-04">从贷款利息算到经济利润</a></td>
+</tr>
+<tr>
+<td><strong>概率与赔率</strong></td>
+<td>650 个预警客户中 160 人违约、490 人正常。一次问“预警客户中有多少比例违约”，另一次问“违约人数是正常人数的多少倍”。</td>
+<td>前者为 160/650，约 24.62%；后者为 160/490，约 0.327。估算平均损失用第一项。<a href="../02_Core_Readings/QA-01.html#detail-07">跟随同一组客户推导 Bayes</a></td>
+</tr>
+<tr>
+<td><strong>金额预测中的均值与中位数</strong></td>
+<td>某日预测对数金额为 ln(100)，对数误差条件正态、均值为零、方差 0.04。分别问中间位置和大量同类收款的平均金额。</td>
+<td>前者为 100，后者约 102.02。模型取对数时压缩了较大金额，转回原单位后平均值需计入方差。<a href="../02_Core_Readings/QA-11.html#detail-01">查看对数趋势示例</a></td>
+</tr>
+<tr>
+<td><strong>欧式平价与美式价格范围</strong></td>
+<td>同一标的、相同执行价和到期日、确定股息，分别允许只在到期日行权和提前行权。</td>
+<td>欧式组合对每个到期状态逐一复制，可由 put 报价推出唯一 call 价格；引入提前行权后要检查中途收付，通常只能得出差价区间。<a href="../02_Core_Readings/FMP-13.html#detail-03">比较两个到期状态和美式区间</a></td>
+</tr>
+<tr>
+<td><strong>累计收益与历史波动率</strong></td>
+<td>价格从 100 升到 105 又回到 100。分别问这两天赚了多少，以及每日收益有多分散。</td>
+<td>无股息时累计简单收益为零；两天对数收益一正一负，按样本分母计算的每日波动率约 6.90%。<a href="../02_Core_Readings/VRM-15.html#detail-02">核对收益口径与样本分母</a></td>
+</tr>
+</tbody></table></div>
+<p><a href="Glossary.html">术语表</a> · <a href="Formulas.html">公式手册</a> · <a href="../00_Start_Here/Route.html">教学路线</a></p>
+<footer class="page-foot"><a href="../../03_Review_Handbooks/Comparisons.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article><nav class="toc" aria-label="本篇小节"><p>本篇小节</p><ol><li><a href="#%E7%8E%B0%E9%87%91%E6%B5%81%E4%B8%8E%E6%8A%A5%E4%BB%B7">现金流与报价</a></li><li><a href="#%E9%A3%8E%E9%99%A9%E6%B2%BB%E7%90%86%E4%B8%8E%E7%BB%A9%E6%95%88">风险、治理与绩效</a></li><li><a href="#%E4%BB%8E%E7%BB%9F%E8%AE%A1%E8%AF%AD%E8%A8%80%E7%BF%BB%E8%AF%91%E5%9B%9E%E9%87%91%E8%9E%8D%E9%97%AE%E9%A2%98">从统计语言翻译回金融问题</a></li><li><a href="#%E5%90%88%E7%BA%A6%E6%9D%A1%E6%AC%BE%E5%86%B3%E5%AE%9A%E8%B0%81%E5%9C%A8%E4%BD%95%E6%97%B6%E4%BB%98%E9%92%B1">合约条款决定谁在何时付钱</a></li><li><a href="#%E5%90%8C%E4%B8%80%E4%B8%AA%E5%A4%B4%E5%AF%B8%E5%9B%9B%E7%A7%8D%E9%A3%8E%E9%99%A9%E5%88%BB%E5%BA%A6">同一个头寸，四种风险刻度</a></li><li><a href="#%E6%94%B9%E5%8F%98%E4%B8%80%E4%B8%AA%E6%9D%A1%E4%BB%B6%E7%9A%84%E5%85%AD%E7%BB%84%E9%A2%98">改变一个条件的六组题</a></li></ol></nav></main></body></html>

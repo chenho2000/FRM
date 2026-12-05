@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>B-07 · 四类衍生品的承诺 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="07"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="../03_Review_Handbooks/Glossary.html">术语</a><a href="../03_Review_Handbooks/Formulas.html">公式</a></nav></div></header><main class="shell"><article id="lesson"><h1>B-07 · 四类衍生品的承诺</h1><details class="mobile-toc"><summary>本篇小节</summary><ol><li><a href="#%E5%9C%A8%E5%90%8C%E4%B8%80%E6%A0%87%E7%9A%84%E4%B8%8A%E5%AF%B9%E7%85%A7">在同一标的上对照</a></li><li><a href="#%E5%90%8C%E4%B8%80%E7%A7%8D%E9%94%81%E4%BB%B7%E6%89%BF%E8%AF%BA%E7%8E%B0%E9%87%91%E5%9C%A8%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E7%9C%9F%E7%9A%84%E8%A6%81%E4%BA%A4">同一种锁价承诺，现金在什么时候真的要交？</a></li><li><a href="#%E5%90%88%E4%B8%8A%E8%AE%B2%E4%B9%89%E5%90%8E">合上讲义后</a></li></ol></details>
+<p><a id="read-nav"></a></p>
+<p><strong>必要先修单元</strong> · 衔接 <a href="../02_Core_Readings/FMP-04.html#lo-01">FMP-04 的本地 LO 01</a>。</p>
+<p><strong>读完可做</strong>　判断谁有义务、谁有权利，并计算远期、期权或互换的一笔现金流。</p>
+<p><strong>建议先修</strong>　<a href="05.html">B-05 · 债券：从票息到价格</a>、<a href="06.html">B-06 · 仓位、到期支付与损益</a></p>
+<p>第 7 / 70 篇 · <a href="../README.html">总入口</a> · <a href="../00_Start_Here/Route.html">教学路线</a></p>
+<p>三个月后必须进口铜的厂商，担心价格上涨。<strong>Derivative</strong>（衍生品）约定的现金流取决于另一标的，如铜价、汇率或利率。先判断双方是否都有义务，再看什么时候交换款项。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>合同</th>
+<th>今天约定</th>
+<th>后续现金流</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Forward 远期</td>
+<td>双方锁定日期、数量和交割价格 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi></mrow><annotation encoding="application/x-tex">K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span></span></span></span></span></td>
+<td>到期按 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi></mrow><annotation encoding="application/x-tex">K</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span></span></span></span></span> 买卖；可约定现金结算</td>
+</tr>
+<tr>
+<td>Futures 期货</td>
+<td>交易所标准合约，通常经中央清算</td>
+<td>每日按结算价变动划款，须维持保证金</td>
+</tr>
+<tr>
+<td>Option 期权</td>
+<td>买方付 premium（权利金），取得选择权</td>
+<td>call 给买权、put 给卖权，卖方被行权时须履约</td>
+</tr>
+<tr>
+<td>Swap 互换</td>
+<td>双方交换两组按规则计算的现金流</td>
+<td>如同币种固定利息和浮动利息按期净付</td>
+</tr>
+</tbody></table></div>
+<h2 id="在同一标的上对照">在同一标的上对照</h2>
+<p>一吨铜，到期现货价 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub></mrow><annotation encoding="application/x-tex">S_T</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">T</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span>，远期交割价 100。买方到期现金等价支付为 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>T</mi></msub><mo>−</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">S_T-100</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3283em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.13889em;">T</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">100</span></span></span></span></span>；若市价为 85，远期亏 15，但工厂可按 85 买现货，净采购支出仍是 100。若改买执行价 100、权利金 4 的 call，到期只在市价高于 100 时行权。以市价 85 为例，到期支付 0，总采购成本 89；以 120 为例，支付 20，总成本 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>120</mn><mo>−</mo><mn>20</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>104</mn></mrow><annotation encoding="application/x-tex">120-20+4=104</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">120</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">20</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">104</span></span></span></span></span>。此处忽略融资与交割差异。远期锁成本，call 给成本设上限并保留下跌好处。</p>
+<p><img src="../../00_Start_Here/Figures/call-payoff.png" alt="同一买权的到期支付与计入 4 元权利金后的到期利润"></p>
+<p><strong>Margin</strong>（保证金）担保履约，期货初始保证金并非购买标的的价款。标准利率互换的 <strong>notional</strong>（名义本金）只用于计息。例如一年期内某半年，本金 100 万，收固定 4%、付浮动 5%（按单利，半年 0.5 年），净现金流 <span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1,000,000</mn><mo stretchy="false">(</mo><mn>0.04</mn><mo>−</mo><mn>0.05</mn><mo stretchy="false">)</mo><mn>0.5</mn><mo>=</mo><mo>−</mo><mn>5,000</mn></mrow><annotation encoding="application/x-tex">1{,}000{,}000(0.04-0.05)0.5=-5{,}000</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">1</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span><span class="mopen">(</span><span class="mord">0.04</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">0.05</span><span class="mclose">)</span><span class="mord">0.5</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">−</span><span class="mord">5</span><span class="mord"><span class="mpunct">,</span></span><span class="mord">000</span></span></span></span></span>。先定收付两条腿的方向再计算。</p>
+<h2 id="同一种锁价承诺现金在什么时候真的要交">同一种锁价承诺，现金在什么时候真的要交？</h2>
+<p>对比一份到期一次结算的远期与一份每日盯市的期货。两份都是买入一单位、初始价格 100；为了只看现金时间线，假定交易成本、融资利率均为零，期货和到期标的价格路径为 100 → 88 → 103，中间价格不对应远期现金结算。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>日期</th>
+<th align="right">未抵押、到期才结算的远期</th>
+<th align="right">每日盯市的期货</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>建仓</td>
+<td align="right">0</td>
+<td align="right">初始保证金另作担保，损益现金流 0</td>
+</tr>
+<tr>
+<td>第一天</td>
+<td align="right">合约可能已贬值，合约现金收付为 0</td>
+<td align="right"><span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>88</mn><mo>−</mo><mn>100</mn><mo>=</mo><mo>−</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">88-100=-12</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">88</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">100</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">−</span><span class="mord">12</span></span></span></span></span></td>
+</tr>
+<tr>
+<td>到期日</td>
+<td align="right"><span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>103</mn><mo>−</mo><mn>100</mn><mo>=</mo><mo>+</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">103-100=+3</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">103</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">100</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">+</span><span class="mord">3</span></span></span></span></span></td>
+<td align="right"><span class="math-i"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>103</mn><mo>−</mo><mn>88</mn><mo>=</mo><mo>+</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">103-88=+15</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">103</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">88</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">+</span><span class="mord">15</span></span></span></span></span></td>
+</tr>
+<tr>
+<td>累计损益现金流</td>
+<td align="right">+3</td>
+<td align="right">+3</td>
+</tr>
+</tbody></table></div>
+<p>相同累计损益要求期货持有者在第一天有能力支付 12。若可用于日常结算的现金只有 5，须另找 7。零融资利率的假设去掉后，不同日期现金的融资与再投资也会影响终值。现实远期可能受抵押协议约束，题中一次结算的条件不能默认为所有 OTC 合约都适用。</p>
+<p>若把买入远期换成支付 4 权利金的买入 call、执行价 100，则到期收到 3，但未计融资的净利润为 −1。再把同一思路移到普通互换：每个付息日分别列两条腿的净额，就能看出哪段是已锁定、哪段仍依赖将来重设的利率。</p>
+<h2 id="合上讲义后">合上讲义后</h2>
+<p>用一句话说明期货和远期在中途现金需求上的不同。画出 long call 的 payoff 和计入权利金的 profit。</p>
+<p>本篇是正式 Reading 所需的先修教学。 <a href="../07_Sources/Basics.html">来源与定位</a></p>
+<p><a href="../04_Practice/B-07.html">英文自测</a> · <a href="../05_Solutions/B-07.html">中文解析</a></p>
+<hr>
+<p>上一篇 <a href="06.html">B-06 · 仓位、到期支付与损益</a>　｜　<strong>下一篇</strong> <a href="08.html">B-08 · 把不确定性写成损失分布</a></p>
+<footer class="page-foot"><a href="../../01_Finance_Foundations/07.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article><nav class="toc" aria-label="本篇小节"><p>本篇小节</p><ol><li><a href="#%E5%9C%A8%E5%90%8C%E4%B8%80%E6%A0%87%E7%9A%84%E4%B8%8A%E5%AF%B9%E7%85%A7">在同一标的上对照</a></li><li><a href="#%E5%90%8C%E4%B8%80%E7%A7%8D%E9%94%81%E4%BB%B7%E6%89%BF%E8%AF%BA%E7%8E%B0%E9%87%91%E5%9C%A8%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E7%9C%9F%E7%9A%84%E8%A6%81%E4%BA%A4">同一种锁价承诺，现金在什么时候真的要交？</a></li><li><a href="#%E5%90%88%E4%B8%8A%E8%AE%B2%E4%B9%89%E5%90%8E">合上讲义后</a></li></ol></nav></main></body></html>

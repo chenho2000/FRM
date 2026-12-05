@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FRM Part I · Glossary · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="Glossary"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="Glossary.html">术语</a><a href="Formulas.html">公式</a></nav></div></header><main class="shell"><article id="lesson"><h1>FRM Part I · Glossary</h1><details class="mobile-toc"><summary>本篇小节</summary><ol><li><a href="#%E4%BB%8E%E4%B8%80%E5%BC%A0%E7%8E%B0%E9%87%91%E6%B5%81%E8%A1%A8%E5%BC%80%E5%A7%8B">从一张现金流表开始</a></li><li><a href="#%E4%BC%81%E4%B8%9A%E9%A3%8E%E9%99%A9%E4%B8%8E%E6%8A%95%E8%B5%84%E7%BB%84%E5%90%88">企业风险与投资组合</a></li><li><a href="#%E7%BB%9F%E8%AE%A1%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E4%B8%8E%E9%A2%84%E6%B5%8B">统计、时间序列与预测</a></li><li><a href="#%E6%9C%BA%E6%9E%84%E4%BA%A4%E6%98%93%E4%B8%8E%E6%B8%85%E7%AE%97">机构、交易与清算</a></li><li><a href="#%E8%A1%8D%E7%94%9F%E5%93%81%E5%80%BA%E5%88%B8%E4%B8%8E%E6%8C%89%E6%8F%AD">衍生品、债券与按揭</a></li><li><a href="#%E6%8D%9F%E5%A4%B1%E5%BA%A6%E9%87%8F%E8%B5%84%E6%9C%AC%E4%B8%8E%E6%A8%A1%E5%9E%8B">损失度量、资本与模型</a></li><li><a href="#%E5%88%A9%E7%8E%87%E6%95%8F%E6%84%9F%E5%BA%A6%E4%B8%8E%E6%9C%9F%E6%9D%83%E4%BC%B0%E5%80%BC">利率敏感度与期权估值</a></li></ol></details>
+<p>按主题查找，或用编辑器搜索英文全称和缩写。每行先指明一个术语在本课程里回答什么问题，再标出最容易误用的另一个词。点「定位」回到含情境、条件或算例的讲义。</p>
+<p><a href="#basics">入门</a> · <a href="#risk">风险治理与组合</a> · <a href="#stats">统计与预测</a> · <a href="#markets">机构、交易与清算</a> · <a href="#products">衍生品与固定收益</a> · <a href="#models">风险度量与模型</a> · <a href="#valuation">利率敏感度与期权估值</a></p>
+<p><a id="basics"></a></p>
+<h2 id="从一张现金流表开始">从一张现金流表开始</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cash flow</td>
+<td>某个日期实际或约定收付的金额，需标方向和币种。</td>
+<td>Profit 是按既定会计或交易口径计量的收益。</td>
+<td><a href="../01_Finance_Foundations/01.html">讲义</a></td>
+</tr>
+<tr>
+<td>Asset</td>
+<td>能给持有人带来经济利益的资源或权利，例如企业拥有的贷款债权。</td>
+<td>Liability 是同笔交易对另一方形成的义务。</td>
+<td><a href="../01_Finance_Foundations/01.html">讲义</a></td>
+</tr>
+<tr>
+<td>Liability</td>
+<td>由过去事项产生的现有支付或交付义务。</td>
+<td>Equity 在满足负债后的剩余归所有者。</td>
+<td><a href="../01_Finance_Foundations/01.html">讲义</a></td>
+</tr>
+<tr>
+<td>Debt</td>
+<td>约定付息、还本等义务的融资工具。</td>
+<td>Equity 通常没有同样约定的到期还本顺序。</td>
+<td><a href="../01_Finance_Foundations/01.html">讲义</a></td>
+</tr>
+<tr>
+<td>Equity</td>
+<td>所有者对净资产的剩余权益。</td>
+<td>Market capitalization 按市场价格衡量股票价值，可能不同于账面权益。</td>
+<td><a href="../01_Finance_Foundations/01.html">讲义</a></td>
+</tr>
+<tr>
+<td>Primary / secondary market</td>
+<td>新发行时向融资者提供资金的市场；其后已有证券在投资人间换手的市场。</td>
+<td>交易所在何处撮合，与是否新发行是两个维度。</td>
+<td><a href="../01_Finance_Foundations/02.html">讲义</a></td>
+</tr>
+<tr>
+<td>Present value (PV)</td>
+<td>按指定折现规则把未来款项换算到今天的等值金额。</td>
+<td>Future value 表示把今天资金累积到未来。</td>
+<td><a href="../01_Finance_Foundations/03.html">讲义</a></td>
+</tr>
+<tr>
+<td>Discount factor</td>
+<td>未来某一日期支付 1 单位金额的现值乘数。</td>
+<td>Discount rate 是利率，需连同期限定出乘数。</td>
+<td><a href="../02_Core_Readings/VRM-09.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Compounding</td>
+<td>把利息计入下一期计息基础，使现金跨期累积。</td>
+<td>Simple interest 只按原本金及时间计息。</td>
+<td><a href="../01_Finance_Foundations/03.html">讲义</a></td>
+</tr>
+<tr>
+<td>Effective annual rate (EAR)</td>
+<td>在既定计息规则下一整年的实际增长比例。</td>
+<td>Nominal annual rate 需给年内计息次数后才能换算增长比例。</td>
+<td><a href="../01_Finance_Foundations/04.html">讲义</a></td>
+</tr>
+<tr>
+<td>Basis point (bp)</td>
+<td>百分之一的一个百分点，等于利率小数 0.0001。</td>
+<td>Percentage point 等于 100 bp。</td>
+<td><a href="../01_Finance_Foundations/04.html">讲义</a></td>
+</tr>
+<tr>
+<td>Simple return</td>
+<td>期末含分配财富相对期初财富的比例增量。</td>
+<td>Log return 可跨期相加，简单收益跨期需连乘增长因子。</td>
+<td><a href="../02_Core_Readings/QA-12.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Log return</td>
+<td>同口径总财富增长倍数的自然对数。</td>
+<td>Volatility 是回报的离散程度。</td>
+<td><a href="../02_Core_Readings/QA-12.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Coupon rate</td>
+<td>按债券面值计算约定票息的年化利率。</td>
+<td>Yield 由价格、期限与现金流共同决定。</td>
+<td><a href="../01_Finance_Foundations/05.html">讲义</a></td>
+</tr>
+<tr>
+<td>Face value / par</td>
+<td>计算票息和约定还本常用的面值基数。</td>
+<td>Market price 是当下交换价格。</td>
+<td><a href="../01_Finance_Foundations/05.html">讲义</a></td>
+</tr>
+<tr>
+<td>Long / short position</td>
+<td>多头持有资产或合约的买方方向，空头持与其相反的义务或价格敞口。</td>
+<td>Long option 可指多头 put，其对标的上涨的敏感度通常为负。</td>
+<td><a href="../01_Finance_Foundations/06.html">讲义</a></td>
+</tr>
+<tr>
+<td>Payoff</td>
+<td>合约依条款在指定日期的给付，方向依买卖方而定。</td>
+<td>Profit 还要计买入价、权利金及题设的其他成本。</td>
+<td><a href="../02_Core_Readings/FMP-12.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Profit and loss (P&amp;L)</td>
+<td>某期间头寸产生的货币盈亏，需区分市值变动与实际结算。</td>
+<td>Return 以投资基数标准化，通常是比例。</td>
+<td><a href="../01_Finance_Foundations/06.html">讲义</a></td>
+</tr>
+<tr>
+<td>Notional principal</td>
+<td>用于确定合约现金流规模的参考本金。</td>
+<td>Market value 是当前合约价值，二者量级可差很远。</td>
+<td><a href="../01_Finance_Foundations/07.html">讲义</a></td>
+</tr>
+<tr>
+<td>Volatility</td>
+<td>给定期间收益的标准差，写明频率和年化假设。</td>
+<td>Variance 是标准差平方，其单位也平方。</td>
+<td><a href="../02_Core_Readings/QA-12.html#lo-02">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="risk"></a></p>
+<h2 id="企业风险与投资组合">企业风险与投资组合</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Risk appetite</td>
+<td>为达成战略目标，企业愿意承担的风险种类与程度。</td>
+<td>Risk capacity 是资本、流动性等约束下的承受能力。</td>
+<td><a href="../02_Core_Readings/FRM-02.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Risk limit</td>
+<td>落实风险偏好的可执行边界，须有监控与超限升级。</td>
+<td>Risk profile 是当前风险状况。</td>
+<td><a href="../02_Core_Readings/FRM-02.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Enterprise risk management (ERM)</td>
+<td>从企业目标出发，在各业务间统一识别、评估、应对风险。</td>
+<td>Silo management 各自处理局部敞口，跨部门联动易遗漏。</td>
+<td><a href="../02_Core_Readings/FRM-08.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Risk culture</td>
+<td>在激励、问责和异议处理等实际行为中体现的风险态度。</td>
+<td>书面政策可能与实际行为有差距。</td>
+<td><a href="../02_Core_Readings/FRM-08.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Market risk</td>
+<td>价格、利率、波动率等市场因子变化造成价值变动的风险。</td>
+<td>Credit risk 涉及对手履约能力或信用恶化。</td>
+<td><a href="../02_Core_Readings/FRM-01.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Funding liquidity risk</td>
+<td>需要付款时无法及时以可承受成本取得现金。</td>
+<td>Market liquidity risk 关注能否按合理价格卖出资产。</td>
+<td><a href="../02_Core_Readings/FRM-01.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Market liquidity risk</td>
+<td>市场深度或交易意愿不足使变现付出价格让步。</td>
+<td>交易迟缓可能进一步引发 funding liquidity risk。</td>
+<td><a href="../02_Core_Readings/FRM-01.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Operational risk</td>
+<td>人员、流程、系统或外部事件引起损失的风险。</td>
+<td>Strategic risk 来自经营战略选择等因素。</td>
+<td><a href="../02_Core_Readings/VRM-07.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Securitization</td>
+<td>以一组资产现金流支持发行证券，可用优先顺序划分权利。</td>
+<td>单笔贷款转售未必涉及资产池或分层。</td>
+<td><a href="../02_Core_Readings/FRM-04.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Special purpose vehicle (SPV)</td>
+<td>按特定目的持有资产或签约的实体。</td>
+<td>Sponsor 仍可能承担流动性支持或留存分层风险。</td>
+<td><a href="../02_Core_Readings/FRM-04.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Credit default swap (CDS)</td>
+<td>买方付保费，卖方针对参考债务的约定信用事件提供保护。</td>
+<td>Total return swap 连同参考资产价格和收益一起传递。</td>
+<td><a href="../02_Core_Readings/FRM-04.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Tranche</td>
+<td>依现金分配和损失顺序享有不同权利的分层。</td>
+<td>Credit rating 给出信用判断，不能代替损失顺序。</td>
+<td><a href="../02_Core_Readings/FRM-04.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Efficient frontier</td>
+<td>给定风险水平可取得最高期望收益的一组可行组合。</td>
+<td>Minimum variance portfolio 是在可行组合中方差最低的点。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Beta</td>
+<td>收益对市场或指定因子的线性敏感度；市场 beta 等于与市场协方差除以市场方差。</td>
+<td>Correlation 仅度量标准化线性关联。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-06">讲义</a></td>
+</tr>
+<tr>
+<td>Capital asset pricing model (CAPM)</td>
+<td>均衡期望收益由无风险率与市场 beta 所获风险溢价决定。</td>
+<td>APT 允许多种获补偿的共同因子。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Capital market line (CML)</td>
+<td>用总波动率标示无风险资产与市场有效组合的收益关系。</td>
+<td>Security market line 横轴是 beta，适用于一般资产。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Sharpe ratio</td>
+<td>平均超额收益相对于差额收益波动；无风险率恒定时分母可用组合波动率。</td>
+<td>Treynor ratio 用市场 beta 作分母。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Jensen's alpha</td>
+<td>观察到的平均回报超过 CAPM 所需回报的部分。</td>
+<td>Active return 直接减指定委托基准。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Tracking error (TE)</td>
+<td>主动收益即组合与基准收益差的标准差。</td>
+<td>Information ratio 用平均主动收益除以 TE。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Sortino ratio</td>
+<td>平均收益超过目标的部分除以相对目标的下行偏差。</td>
+<td>Sharpe 也计入向上波动。</td>
+<td><a href="../02_Core_Readings/FRM-05.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Factor loading</td>
+<td>资产收益对某个因子意外变动的敏感度。</td>
+<td>Factor premium 是每单位暴露要求或观察到的期望补偿。</td>
+<td><a href="../02_Core_Readings/FRM-06.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>SMB / HML</td>
+<td>小盘减大盘、高账面市值比减低账面市值比两种风格因子收益。</td>
+<td>市场超额收益是三因子模型的另一维。</td>
+<td><a href="../02_Core_Readings/FRM-06.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Data lineage</td>
+<td>记录一项风险数字从源系统到报告经历的转换。</td>
+<td>Completeness 关注是否覆盖所有重大暴露。</td>
+<td><a href="../02_Core_Readings/FRM-07.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Reverse stress testing</td>
+<td>从给定失败条件反推能触发它的情景或因子组合。</td>
+<td>常规压力测试从指定冲击出发求损失。</td>
+<td><a href="../02_Core_Readings/VRM-08.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Conflict of interest</td>
+<td>利益关系可能妨碍独立判断或履行职责，需按 Code 处理与披露。</td>
+<td>Confidentiality 约束信息使用和分发。</td>
+<td><a href="../02_Core_Readings/FRM-11.html#lo-01">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="stats"></a></p>
+<h2 id="统计时间序列与预测">统计、时间序列与预测</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Conditional probability</td>
+<td>在某信息已知后，把样本空间缩至满足条件的结果，再计算目标事件所占概率。</td>
+<td>看清条件的分母；有预警时的违约概率与已违约时发预警的概率可以很不同。</td>
+<td><a href="../02_Core_Readings/QA-01.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Bayes’ rule</td>
+<td>用证据在各状态下出现的可能性，把先验状态概率更新为后验概率。</td>
+<td>Likelihood 衡量已设状态下数据的相对支持度。</td>
+<td><a href="../02_Core_Readings/QA-01.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Independence</td>
+<td>知道一个变量的取值不改变另一个的分布。</td>
+<td>Mutually exclusive 指事件不能同时发生。</td>
+<td><a href="../02_Core_Readings/QA-01.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Probability mass function / density (PMF / PDF)</td>
+<td>PMF 给每个离散点的概率；连续密度在区间上的积分给该区间概率。</td>
+<td>CDF 给不超过阈值的累计概率。</td>
+<td><a href="../02_Core_Readings/QA-02.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Quantile</td>
+<td>在采用左分位定义时，累计概率达到指定水平的最小阈值。</td>
+<td>Expected shortfall 还需要看阈值附近与更远的尾部损失。</td>
+<td><a href="../02_Core_Readings/QA-02.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Skewness / kurtosis</td>
+<td>标准化三阶、四阶中心矩，分别反映分布的不对称与极端偏离的影响。</td>
+<td>Excess kurtosis 在普通峰度上减 3。</td>
+<td><a href="../02_Core_Readings/QA-05.html#lo-08">讲义</a></td>
+</tr>
+<tr>
+<td>Mixture distribution</td>
+<td>先抽状态，再依该状态的分布抽结果；可产生厚尾。</td>
+<td>给两个同时持有的投资配权重，需要它们的联合分布。</td>
+<td><a href="../02_Core_Readings/QA-03.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Covariance / correlation</td>
+<td>协方差衡量共同偏离，含两变量单位的乘积；相关系数再除以两标准差。</td>
+<td>非线性依赖可在 Pearson 相关为零时存在。</td>
+<td><a href="../02_Core_Readings/QA-04.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Estimator / estimate</td>
+<td>从任何样本计算统计量的规则，以及将规则用于本次样本所得的具体数值。</td>
+<td>Parameter 指总体中待估的量。</td>
+<td><a href="../02_Core_Readings/QA-05.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Standard error (SE)</td>
+<td>估计量在重复抽样中的标准差，衡量估计精度。</td>
+<td>Standard deviation 描述单次结果的分散程度。</td>
+<td><a href="../02_Core_Readings/QA-05.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Confidence interval</td>
+<td>用规定的抽样程序构造、按目标频率覆盖未知参数的区间。</td>
+<td>Prediction interval 为未来一次实际观察计入额外随机性。</td>
+<td><a href="../02_Core_Readings/QA-06.html#lo-06">讲义</a></td>
+</tr>
+<tr>
+<td>Type I / Type II error</td>
+<td>真零假设被拒绝；指定备择为真时仍未能拒绝零假设。</td>
+<td>Power 为一减该备择下的第二类错误概率。</td>
+<td><a href="../02_Core_Readings/QA-06.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>p-value</td>
+<td>在零假设和检验方向成立时，得到至少同样极端统计量的概率。</td>
+<td>后验概率还需先验和备择的似然。</td>
+<td><a href="../02_Core_Readings/QA-06.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Ordinary least squares (OLS)</td>
+<td>通过最小化样本残差平方和估计线性模型系数。</td>
+<td>Causality 还要求额外的识别依据。</td>
+<td><a href="../02_Core_Readings/QA-07.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>R-squared / adjusted R-squared</td>
+<td>有截距的训练样本回归中，前者衡量解释的总变差比例，后者按残差自由度修正。</td>
+<td>样本外预测误差要在未参与估计的数据上测量。</td>
+<td><a href="../02_Core_Readings/QA-08.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Heteroskedasticity</td>
+<td>给定解释变量的误差方差随其取值变化。</td>
+<td>Autocorrelation 描述不同期误差之间的依赖。</td>
+<td><a href="../02_Core_Readings/QA-09.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Multicollinearity</td>
+<td>某个解释变量与其他解释变量的线性组合高度关联，单个系数难以精确估计。</td>
+<td>精确共线会使相应的回归系数无法唯一估计，样本内拟合仍可能很好。</td>
+<td><a href="../02_Core_Readings/QA-09.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Covariance stationarity</td>
+<td>有限均值、方差恒定，自协方差只随时间间隔变化。</td>
+<td>White noise 还要求非零滞后的相关性为零。</td>
+<td><a href="../02_Core_Readings/QA-10.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>AR / MA / ARMA</td>
+<td>分别用旧水平、旧随机冲击或二者描述序列依赖。</td>
+<td>移动平均过程中的过去项是冲击，区别于将过去观测直接取平均的平滑器。</td>
+<td><a href="../02_Core_Readings/QA-10.html#lo-08">讲义</a></td>
+</tr>
+<tr>
+<td>Unit root / random walk</td>
+<td>单位根使某类冲击对水平留下永久影响；无漂移随机游走是简单例子。</td>
+<td>确定性趋势附近的波动可以在去趋势后均值回归。</td>
+<td><a href="../02_Core_Readings/QA-11.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Historical / implied volatility</td>
+<td>一种从已实现回报估计，另一种把期权价格代入给定模型反解。</td>
+<td>两者时间窗口、测度及对模型的依赖均需写明。</td>
+<td><a href="../02_Core_Readings/QA-12.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Monte Carlo simulation</td>
+<td>从假定的模型抽取大量可能路径，再估计价格或风险统计量。</td>
+<td>非参数 bootstrap 从已有观测有放回重抽。</td>
+<td><a href="../02_Core_Readings/QA-13.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Bootstrap</td>
+<td>统计学中有放回地重抽样本以估计抽样分布；有时间依赖时可考虑块抽样。</td>
+<td>固定收益里的 curve bootstrapping 是用市价逐点反推曲线。</td>
+<td><a href="../02_Core_Readings/QA-13.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Principal components analysis (PCA)</td>
+<td>把协方差或相关矩阵分解为方差依次减小的正交方向。</td>
+<td>第一主成分解释最多输入方差，预测目标可能在别的方向。</td>
+<td><a href="../02_Core_Readings/QA-14.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Overfitting</td>
+<td>模型学到训练样本的偶然规律，换到未见数据时误差增大。</td>
+<td>Underfitting 常同时在训练与验证样本表现差。</td>
+<td><a href="../02_Core_Readings/QA-14.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Regularization</td>
+<td>在拟合损失中加入对模型复杂度的惩罚，降低泛化方差。</td>
+<td>Ridge 惩罚平方系数，LASSO 的绝对值惩罚可产生零系数。</td>
+<td><a href="../02_Core_Readings/QA-15.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Precision / recall</td>
+<td>查准率是被标记的记录中真实正类占比；召回率是全部实际正类中被找出的占比。</td>
+<td>Accuracy 的分母是全体，易受多数类别主导。</td>
+<td><a href="../02_Core_Readings/QA-15.html#lo-09">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="markets"></a></p>
+<h2 id="机构交易与清算">机构、交易与清算</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Banking book / trading book</td>
+<td>银行按相应持有目的与监管划分管理的银行账簿及交易账簿。</td>
+<td>会计分类与监管账簿边界的依据可能不同。</td>
+<td><a href="../02_Core_Readings/FMP-01.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Adverse selection / moral hazard</td>
+<td>前者由签约前信息差改变进入合同的对象；后者由签约后激励改变行为。</td>
+<td>两者都可加剧损失，需要区分筛选与持续监督。</td>
+<td><a href="../02_Core_Readings/FMP-02.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Defined benefit / defined contribution plan</td>
+<td>前者承诺按公式给付退休金，后者规定供款，退休财富随投资结果变化。</td>
+<td>谁承担投资与寿命风险取决于所承诺的义务。</td>
+<td><a href="../02_Core_Readings/FMP-02.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Net asset value (NAV)</td>
+<td>基金净资产除以流通份额，表示每份净值。</td>
+<td>ETF 市场成交价可偏离 NAV。</td>
+<td><a href="../02_Core_Readings/FMP-03.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>High-water mark</td>
+<td>合同规定收取业绩费前需超越的历史净值基准。</td>
+<td>Hurdle rate 是规定的最低收益基准。</td>
+<td><a href="../02_Core_Readings/FMP-03.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Survivorship bias</td>
+<td>样本只保留仍存在的主体，历史风险和收益估计可能偏离原投资机会集。</td>
+<td>Backfill bias 来自基金加入数据库时选择回填历史业绩。</td>
+<td><a href="../02_Core_Readings/FMP-03.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Over-the-counter (OTC)</td>
+<td>交易在场外由对手方谈定，可按需要定制。</td>
+<td>场外订约和中央清算可以出现在同一笔交易。</td>
+<td><a href="../02_Core_Readings/FMP-05.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Central counterparty (CCP)</td>
+<td>根据清算规则介入交易，管理成员间原本相互承担的履约风险。</td>
+<td>交易所承担交易组织功能，清算机构管理违约与结算风险。</td>
+<td><a href="../02_Core_Readings/FMP-06.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Initial / variation margin (IM / VM)</td>
+<td>IM 为违约至平仓期间潜在价值变动提供缓冲，VM 根据已发生的盯市变动划付。</td>
+<td>两者的时点、风险窗口和可返还性依合约及清算规则而定。</td>
+<td><a href="../02_Core_Readings/FMP-06.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Netting / collateral</td>
+<td>净额结算按法律协议抵销同一集合的义务；抵押品为剩余风险提供履约保障。</td>
+<td>对冲了经济价格风险，不一定获准在违约时作法律抵销。</td>
+<td><a href="../02_Core_Readings/FMP-06.html#lo-06">讲义</a></td>
+</tr>
+<tr>
+<td>Open interest / trading volume</td>
+<td>未平仓合约数以每份未了合同计一次；成交量累计一段时间内的成交。</td>
+<td>平仓交易也可能增加当日成交量。</td>
+<td><a href="../02_Core_Readings/FMP-07.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Bid / ask</td>
+<td>从报价方看，bid 是买价，ask 是卖价；客户交易方向相反。</td>
+<td>Mid quote 是两边中间值，通常不能同时当成可成交买卖价。</td>
+<td><a href="../02_Core_Readings/FMP-09.html#lo-01">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="products"></a></p>
+<h2 id="衍生品债券与按揭">衍生品、债券与按揭</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Forward / futures</td>
+<td>远期在指定到期日按约定价格交割；期货按标准条款交易并逐日结算损益。</td>
+<td>远期合约价值会变化，初始约定的交割价格仍有效。</td>
+<td><a href="../02_Core_Readings/FMP-10.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Forward price / forward value</td>
+<td>前者是新远期在今天可约定的公平交割价；后者是已有远期今天的资产或负债价值。</td>
+<td>把新旧交割价直接相减得到到期单位价差，换算现值仍需贴现。</td>
+<td><a href="../02_Core_Readings/FMP-10.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Basis / basis risk</td>
+<td>按本库约定，基差等于现货减期货价格；基差的意外变化造成套保误差。</td>
+<td>两个价格都很波动，基差也可能相对稳定。</td>
+<td><a href="../02_Core_Readings/FMP-08.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Hedge ratio</td>
+<td>选定套保目标与工具后，抵消某一风险所需的相对头寸数量或规模。</td>
+<td>实际合约张数还要换算合约乘数和被保敞口。</td>
+<td><a href="../02_Core_Readings/FMP-08.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Cost of carry / convenience yield</td>
+<td>持货需要融资和储存等成本；持有可立即使用的实物也可能产生便利收益。</td>
+<td>便利收益是占有库存的经济服务，可没有现金分红。</td>
+<td><a href="../02_Core_Readings/FMP-11.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Contango / backwardation</td>
+<td>就即期与远期的比较而言，远期高于即期为正向市场，低于即期为反向市场。</td>
+<td>Normal backwardation 的比较基准是预期未来即期价。</td>
+<td><a href="../02_Core_Readings/FMP-11.html#lo-11">讲义</a></td>
+</tr>
+<tr>
+<td>Covered interest parity (CIP)</td>
+<td>按不同货币借贷并用远期锁定换汇后，无摩擦、可融资条件下以同一货币衡量的确定还款相容。</td>
+<td>Uncovered parity 保留了未来汇率不确定性。</td>
+<td><a href="../02_Core_Readings/FMP-09.html#lo-11">讲义</a></td>
+</tr>
+<tr>
+<td>Call / put option</td>
+<td>Call 持有人获得按执行价买入的权利，put 持有人获得按执行价卖出的权利。</td>
+<td>卖方在被行权时负有相应义务。</td>
+<td><a href="../02_Core_Readings/FMP-12.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Intrinsic value / time value</td>
+<td>若当下可以立即行权的非负支付称内在价值；期权市价减该值称时间价值。</td>
+<td>欧式权利不可提前行使，某些情形价格可低于立即行权金额。</td>
+<td><a href="../02_Core_Readings/FMP-13.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Put–call parity</td>
+<td>同标的、执行价与到期的欧式 call 与 put，通过相同到期支付与现货、债券建立无套利等价。</td>
+<td>美式合约的提前行权会改变现金流日期。</td>
+<td><a href="../02_Core_Readings/FMP-13.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Strike price / premium</td>
+<td>执行价约定行权时按多少买卖标的，权利金是取得选择权的代价。</td>
+<td>Moneyness 只比价格与执行价，不能直接判断整笔交易净利润。</td>
+<td><a href="../02_Core_Readings/FMP-12.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Interest rate swap (IRS)</td>
+<td>在约定名义本金上交换两组利息，例如收固定、付浮动。</td>
+<td>同币种普通互换一般不交换名义本金，货币互换依合同可交换。</td>
+<td><a href="../02_Core_Readings/FMP-20.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Forward rate agreement (FRA)</td>
+<td>现在锁定将来某一计息期间利率差额支付的合约。</td>
+<td>若于计息期初结算，需把期末利差现金流折回。</td>
+<td><a href="../02_Core_Readings/FMP-16.html#lo-09">讲义</a></td>
+</tr>
+<tr>
+<td>Spot / forward / par rate</td>
+<td>分别对应到单一到期日的零息率、从两个期限推得的未来期间锁定率、使债券按面值定价的票息率。</td>
+<td>YTM 由特定债券全部约定现金流及价格求出。</td>
+<td><a href="../02_Core_Readings/VRM-10.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Yield to maturity (YTM)</td>
+<td>使债券各期约定现金流现值之和等于全价的单一内部收益率。</td>
+<td>持有期实际收益还取决于卖价、再投资和履约。</td>
+<td><a href="../02_Core_Readings/VRM-11.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Clean price / dirty price</td>
+<td>净价不含应计利息；全价含应计利息，对应结算时金额口径。</td>
+<td>在付息日附近，应先检查结算日与所用日计数规则。</td>
+<td><a href="../02_Core_Readings/FMP-19.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Cheapest to deliver (CTD)</td>
+<td>对可交割债券按期货发票价和转换因子统一口径后，使空头交割成本最低的候选券。</td>
+<td>票面价格最低的债券未必具有最低交割成本。</td>
+<td><a href="../02_Core_Readings/FMP-19.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Mortgage-backed security (MBS)</td>
+<td>用抵押贷款池现金流支持的证券，实际本金归还时点受提前还款影响。</td>
+<td>普通固定现金流债券通常不把借款人再融资选择权纳入现金流。</td>
+<td><a href="../02_Core_Readings/FMP-18.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>SMM / CPR</td>
+<td>单月提前还款率与条件年提前还款率；若每月同速率，全年生存比例按月连乘。</td>
+<td>约定摊还本金与额外提前归还本金应先分开。</td>
+<td><a href="../02_Core_Readings/FMP-18.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Option-adjusted spread (OAS)</td>
+<td>在指定利率路径与行权或提前还款模型下，使模型价匹配市价的一致利差。</td>
+<td>Z-spread 通常基于一组预定现金流静态估计。</td>
+<td><a href="../02_Core_Readings/FMP-18.html#lo-08">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="models"></a></p>
+<h2 id="损失度量资本与模型">损失度量、资本与模型</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Value-at-risk (VaR)</td>
+<td>给定期间、置信度和损失定义下的损失分位数。</td>
+<td>它给出阈值，超过阈值后仍可能亏得更多。</td>
+<td><a href="../02_Core_Readings/VRM-01.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Expected shortfall (ES)</td>
+<td>取损失分布最坏的指定概率质量，计算这段的平均损失。</td>
+<td>离散分布在 VaR 点可能有质量，需切取够用的部分。</td>
+<td><a href="../02_Core_Readings/VRM-01.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Historical simulation / delta-normal VaR</td>
+<td>前者在今天头寸上重放历史联合变化；后者以局部线性暴露和正态因子近似损益。</td>
+<td>局部 delta 会遗漏大幅移动时的曲率。</td>
+<td><a href="../02_Core_Readings/VRM-02.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>EWMA / GARCH</td>
+<td>前者用指数衰减权重更新方差；GARCH 可含常数与滞后条件方差并在参数满足条件时向长期方差回复。</td>
+<td>历史等权样本方差给窗口内每个观察相同权重。</td>
+<td><a href="../02_Core_Readings/VRM-03.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Probability of default (PD)</td>
+<td>规定期限和条件下发生违约的概率。</td>
+<td>Hazard rate 衡量已存活者未来极短期间违约的强度。</td>
+<td><a href="../02_Core_Readings/VRM-04.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Exposure at default (EAD)</td>
+<td>违约发生时按合同与净额安排承担的敞口金额。</td>
+<td>贷款当前本金和未来衍生品正敞口可能相差甚大。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Loss given default (LGD)</td>
+<td>违约时敞口损失掉的比例，常按一减回收率表达。</td>
+<td>Recovery rate 衡量同口径下可收回的比例。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-03">讲义</a></td>
+</tr>
+<tr>
+<td>Expected / unexpected loss (EL / UL)</td>
+<td>EL 是损失的均值。UL 依题目可指损失标准差或尾部分位减 EL。</td>
+<td>将标准差与资本缺口互换会隐含额外的分布和置信度假设。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Economic / regulatory capital</td>
+<td>经济资本由机构自身风险模型和目标估计；监管资本按适用监管定义与要求计算。</td>
+<td>EL 通常先由定价或准备安排覆盖，资本关注额外不利结果。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Rating migration</td>
+<td>借款人信用级别在指定期限内向另一等级变化，可在实际违约前影响估值。</td>
+<td>Default 只是迁移模型中一个可能终态。</td>
+<td><a href="../02_Core_Readings/VRM-04.html#lo-08">讲义</a></td>
+</tr>
+<tr>
+<td>Gaussian copula</td>
+<td>把各主体边际分布通过相关正态潜变量连接为联合分布。</td>
+<td>潜在资产相关与违约指示变量相关有不同数值含义。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-06">讲义</a></td>
+</tr>
+<tr>
+<td>Wrong-way risk</td>
+<td>交易对手变得更可能违约时，机构对其正敞口也系统性增大。</td>
+<td>纯价格风险可以存在于没有对手违约的交易中。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-10">讲义</a></td>
+</tr>
+<tr>
+<td>Risk and control self-assessment (RCSA)</td>
+<td>业务与控制负责人识别风险、审视控制、判断剩余风险并跟踪行动。</td>
+<td>Key risk indicator 是监测风险变化的指标。</td>
+<td><a href="../02_Core_Readings/VRM-07.html#lo-07">讲义</a></td>
+</tr>
+<tr>
+<td>Stress testing / scenario analysis</td>
+<td>在指定的严重变化或联合情境下重估现金、估值或资本缺口。</td>
+<td>VaR 依赖概率及分位口径；指定压力情景通常无需给出发生概率。</td>
+<td><a href="../02_Core_Readings/VRM-08.html#lo-01">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a id="valuation"></a></p>
+<h2 id="利率敏感度与期权估值">利率敏感度与期权估值</h2>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>English term</th>
+<th>含义</th>
+<th>易混项与区分</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Macaulay / modified duration</td>
+<td>Macaulay 是现值权重下的收款时间；modified 衡量对报价收益率变化的相对价格斜率。</td>
+<td>Effective duration 还可通过冲击后重新估计可变现金流求得。</td>
+<td><a href="../02_Core_Readings/FMP-16.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>DV01 / PV01</td>
+<td>收益率曲线或指定因子移动一个基点引起的货币价值变化，先确认符号和名义规模。</td>
+<td>Duration 是相对价格敏感度，数值不可直接当作货币额。</td>
+<td><a href="../02_Core_Readings/VRM-12.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Convexity</td>
+<td>价格随利率变化的二阶曲率，用于修正久期的一阶近似。</td>
+<td>负凸性可出现在含提前行权选择权的债券。</td>
+<td><a href="../02_Core_Readings/VRM-12.html#lo-06">讲义</a></td>
+</tr>
+<tr>
+<td>Key rate 01 (KR01)</td>
+<td>按规定插值仅冲击一个关键期限即期率 1 bp 得到的金额敏感度。</td>
+<td>平行 DV01 与整条曲线同向冲击有关。</td>
+<td><a href="../02_Core_Readings/VRM-13.html#lo-02">讲义</a></td>
+</tr>
+<tr>
+<td>Forward bucket 01</td>
+<td>对指定到期区间的远期率整体冲击 1 bp 后得到的货币敏感度。</td>
+<td>改变远期桶会进入所有跨过该时段的贴现因子。</td>
+<td><a href="../02_Core_Readings/VRM-13.html#lo-06">讲义</a></td>
+</tr>
+<tr>
+<td>Risk-neutral probability</td>
+<td>使可交易资产折现定价关系成立的情景权重。</td>
+<td>Real-world probability 用于实际损失频率等现实分布问题。</td>
+<td><a href="../02_Core_Readings/VRM-14.html#lo-01">讲义</a></td>
+</tr>
+<tr>
+<td>Black–Scholes–Merton (BSM)</td>
+<td>在连续扩散、给定利率和波动率等假设下，用复制关系估值欧式期权的模型。</td>
+<td>隐含波动率把给定价格倒推成模型参数。</td>
+<td><a href="../02_Core_Readings/VRM-15.html#lo-04">讲义</a></td>
+</tr>
+<tr>
+<td>Warrant</td>
+<td>由发行主体授予认购等权利的凭证；公司发行新股履约时会稀释现有每股权益。</td>
+<td>投资者之间的普通股票期权转手本身通常不增发股份。</td>
+<td><a href="../02_Core_Readings/VRM-15.html#lo-08">讲义</a></td>
+</tr>
+<tr>
+<td>Delta / gamma</td>
+<td>Delta 是期权价格对标的价格的一阶导数；gamma 是该斜率对标的再变化的导数。</td>
+<td>Delta 中性头寸仍有曲率风险。</td>
+<td><a href="../02_Core_Readings/VRM-16.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Vega</td>
+<td>期权价格对波动率的导数，报价时可按单位波动率或一个百分点表达。</td>
+<td>标的价格变化对应 delta，波动率改变按 vega 换算。</td>
+<td><a href="../02_Core_Readings/VRM-16.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Theta / rho</td>
+<td>Theta 衡量日历时间推进的价值变化，rho 衡量利率变化的价值影响。</td>
+<td>剩余期限和已流逝时间方向相反，theta 符号随定义改变。</td>
+<td><a href="../02_Core_Readings/VRM-16.html#lo-05">讲义</a></td>
+</tr>
+<tr>
+<td>Portfolio insurance</td>
+<td>用保护性 put 或动态复制其风险敞口为组合设置下方保护。</td>
+<td>动态对冲面临跳空、离散交易和交易成本，实际下限可能失效。</td>
+<td><a href="../02_Core_Readings/VRM-16.html#lo-09">讲义</a></td>
+</tr>
+</tbody></table></div>
+<p><a href="Comparisons.html">概念辨析</a> · <a href="Formulas.html">公式手册</a> · <a href="../README.html">返回课程首页</a></p>
+<footer class="page-foot"><a href="../../03_Review_Handbooks/Glossary.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article><nav class="toc" aria-label="本篇小节"><p>本篇小节</p><ol><li><a href="#%E4%BB%8E%E4%B8%80%E5%BC%A0%E7%8E%B0%E9%87%91%E6%B5%81%E8%A1%A8%E5%BC%80%E5%A7%8B">从一张现金流表开始</a></li><li><a href="#%E4%BC%81%E4%B8%9A%E9%A3%8E%E9%99%A9%E4%B8%8E%E6%8A%95%E8%B5%84%E7%BB%84%E5%90%88">企业风险与投资组合</a></li><li><a href="#%E7%BB%9F%E8%AE%A1%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E4%B8%8E%E9%A2%84%E6%B5%8B">统计、时间序列与预测</a></li><li><a href="#%E6%9C%BA%E6%9E%84%E4%BA%A4%E6%98%93%E4%B8%8E%E6%B8%85%E7%AE%97">机构、交易与清算</a></li><li><a href="#%E8%A1%8D%E7%94%9F%E5%93%81%E5%80%BA%E5%88%B8%E4%B8%8E%E6%8C%89%E6%8F%AD">衍生品、债券与按揭</a></li><li><a href="#%E6%8D%9F%E5%A4%B1%E5%BA%A6%E9%87%8F%E8%B5%84%E6%9C%AC%E4%B8%8E%E6%A8%A1%E5%9E%8B">损失度量、资本与模型</a></li><li><a href="#%E5%88%A9%E7%8E%87%E6%95%8F%E6%84%9F%E5%BA%A6%E4%B8%8E%E6%9C%9F%E6%9D%83%E4%BC%B0%E5%80%BC">利率敏感度与期权估值</a></li></ol></nav></main></body></html>

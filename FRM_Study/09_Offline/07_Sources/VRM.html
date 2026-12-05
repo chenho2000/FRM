@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Valuation and Risk Models · 来源记录 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="VRM"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="../03_Review_Handbooks/Glossary.html">术语</a><a href="../03_Review_Handbooks/Formulas.html">公式</a></nav></div></header><main class="shell single"><article id="lesson"><h1>Valuation and Risk Models · 来源记录</h1>
+<p>范围据上传的 2027 FRM Learning Objectives 印刷页 19–24（PDF 第 20–25 页）和 2027 FRM Study Guide 印刷页 10–11（PDF 第 11–12 页）。以下教学参考均于 <strong>2026-12-03</strong> 打开并阅读所列部分。所有例题、数据、案例中的假设头寸与中文讲解为自编。外部来源用来校对指定概念，不能用来推定 GARP 专有教材中的例题、章节文字或考试评分。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>适用章节</th>
+<th>机构、标题、版本与实际核对位置</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>01</td>
+<td>Artzner、Delbaen、Eber、Heath，<em>Mathematical Finance</em> 9(3)，1999-07，§2–3 的相容性公理及 VaR 次可加性反例。原文采用头寸价值方向，讲义转换为损失方向。<a href="https://www.lexifi.com/pdf/Coherent%20Measures%20of%20Risk.pdf">Coherent Measures of Risk</a></td>
+</tr>
+<tr>
+<td>01–03</td>
+<td>Jón Daníelsson，<em>Financial Risk Forecasting Notebook</em>，在线章未标独立出版日期，§23.5–23.7 的历史模拟、离散尾部权重、EWMA 和 Gaussian GARCH。原书按收益左尾排序，本文按损失右尾的广义逆定义 VaR；有限样本刚好落在边界时须注明次序统计量。<a href="https://www.financialriskforecasting.com/notebook/Risk/VaR.html">Implementing risk forecasts</a></td>
+</tr>
+<tr>
+<td>04</td>
+<td>美国 SEC Office of Investor Education and Advocacy 与 Office of Credit Ratings，2017-10-12，等级含义、局限、发行人及投资人付费利益冲突。<a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-8">The ABCs of Credit Ratings</a></td>
+</tr>
+<tr>
+<td>05</td>
+<td>Scope Ratings，<em>Public Finance Sovereign Ratings</em>，历史方法版 2020-04-21，第 11–13 页银行与主权关联、附录第 31 页主权违约分类与案例。该方法版本已退役，仅用于历史分类与因果讨论。<a href="https://scopedocumentsstrorage.blob.core.windows.net/methodologies/Retired/2020/20200421%20Scope%2BRatings_Sovereign%2BRating%2BMethodology_Retired.pdf">Sovereign Rating Methodology</a></td>
+</tr>
+<tr>
+<td>06</td>
+<td>Basel Committee on Banking Supervision (BCBS)，2005-07-05，核对官方说明页对 PD、LGD、EAD 与资本模型输入的说明。讲义中 Vasicek 模型从正态门槛推导，未复刻包含监管校准项的资本公式。<a href="https://www.bis.org/publications/explanatory-note-basel-ii-irb-risk-weight-functions">An Explanatory Note on the Basel II IRB Risk Weight Functions</a></td>
+</tr>
+<tr>
+<td>07</td>
+<td>BCBS，Basel Framework，2019-12-15 版 OPE25.1–25.7，旧法八业务线与业务系数。<a href="https://www.bis.org/committees/bcbs/basel-framework/standard/ope/25/inforce/2019-12-15/published/2019-12-15">Historical Standardised Approach</a></td>
+</tr>
+<tr>
+<td>07</td>
+<td>BCBS，Basel Framework，页面列 2023-01-01 起适用版本，OPE10.1、OPE25.1–25.7，定义、BIC、ILM、ORC 与边际系数。该页面列有 2027-01-01 后续版，备考其他版本或应用于实际辖区时须重新核对。<a href="https://www.bis.org/committees/bcbs/basel-framework/standard/ope?allChapters=true">Calculation of RWA for operational risk</a></td>
+</tr>
+<tr>
+<td>07</td>
+<td>BCBS，2003-02，七种操作风险事件类型和例示。<a href="https://www.bis.org/publications/200302-guidelines-sound-practices-management-and-supervision-operational-risk.pdf">Sound Practices for the Management and Supervision of Operational Risk</a></td>
+</tr>
+<tr>
+<td>08</td>
+<td>BCBS，2018-10-17 指导文件及整编 RMA30，阅读原则 1–9，特别是重要风险、基准场景、独立挑战与沟通。<a href="https://www.bis.org/publications/201810-guidelines-stress-testing-principles">Stress testing principles</a> · <a href="https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/rma/30">RMA30</a></td>
+</tr>
+<tr>
+<td>08</td>
+<td>Federal Reserve Board，持续维护网页，正文 “Stress Tests” 与历史资本框架说明，未采用任何年份假设情景数字。<a href="https://www.federalreserve.gov/supervisionreg/stress-tests-capital-planning.htm">Stress Tests</a></td>
+</tr>
+<tr>
+<td>09</td>
+<td>美国财政部 Bureau of the Fiscal Service，TreasuryDirect 动态页面无独立发布日期，核对本金与息票拆分、单次零息支付及托管渠道。<a href="https://www.treasurydirect.gov/marketable-securities/strips/">STRIPS</a></td>
+</tr>
+<tr>
+<td>09–12</td>
+<td>OpenStax / Rice University，<em>Principles of Finance</em> §10.2，本次访问在线第一版路径，核对现金流时间线、年金、面值与 YTM 折现。<a href="https://openstax.org/books/principles-finance/pages/10-2-bond-valuation">Bond Valuation</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td>Michael Fleming、Giang Nguyen，Federal Reserve Bank of New York Staff Report 624，2013-08，修订于 2018-08，§4.1 的期限间共变与水平、斜率、曲率因素。讲义中的 KR01 和 PCA 例用自设节点。<a href="https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr624.pdf#page=30">Price and Size Discovery in Financial Markets</a></td>
+</tr>
+<tr>
+<td>14–16</td>
+<td>Kerry Back（Rice）、Hong Liu（Washington University in St. Louis）、Mark Loewenstein（Maryland），<em>Pricing and Hedging Derivative Securities</em> 在线教学草稿，未标独立章发布日期。阅读 §4.1 的复制和单步风险中性定价、§9 的连续股息公式、Greeks 与离散对冲。利率为连续复利，vega 导数按 1.00 的波动率变动定义。<a href="https://book.derivative-securities.org/Chapter_Trees.html">Binomial Trees</a> · <a href="https://book.derivative-securities.org/Chapter_BlackScholes.html">The Black-Scholes Formula</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="哪些步骤可自行检验">哪些步骤可自行检验</h2>
+<p>信用矩阵按行归一，累计违约概率可另用生存概率相减。债券套利逐日期匹配现金流。Duration、convexity 和 KR01 对同一组重估值求有限差分。欧式期权可比较 put–call parity、复制成本或风险中性折现价。这些是原创推导和交叉检验；没有读取 GARP 书籍正文，因而 CreditMetrics 实施细节、Warrant 稀释口径、特定市场 day count 变体及监管版本，仍应按所用教材或合同核对。<a href="../08_Quality_Checks/VRM.html">数值复算</a> · <a href="../03_Review_Handbooks/VRM.html">本区摘要</a></p>
+<footer class="page-foot"><a href="../../07_Sources/VRM.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article></main></body></html>

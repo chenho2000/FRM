@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>风险管理基础 · 从金融零基础复查 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="Beginner-FRM"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="../03_Review_Handbooks/Glossary.html">术语</a><a href="../03_Review_Handbooks/Formulas.html">公式</a></nav></div></header><main class="shell single"><article id="lesson"><h1>风险管理基础 · 从金融零基础复查</h1>
+<p>本页只包含<a href="Reread-FRM.html">上轮记录</a>中保留的 23 条。下表从持仓、现金日期、损益承担者和决策权限核对原讲解，补写 20 条。复算表列出了金额、收益和风险尺度的核对结果。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>学习目标</th>
+<th>本轮处理</th>
+<th>初学时要分清什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../02_Core_Readings/FRM-01.html#detail-01">FRM-01 / 01</a></td>
+<td>补写</td>
+<td><a id="frm-01-01"></a> 用相同油价和合约，把经营套保与纯粹押涨拆成两本账。 <a href="../02_Core_Readings/FRM-01.html#beginner-01">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-01.html#detail-05">FRM-01 / 05</a></td>
+<td>补写</td>
+<td><a id="frm-01-05"></a> 同一债券在两种付款安排下，一次出现急售折价，一次只出现筹资缺口。 <a href="../02_Core_Readings/FRM-01.html#beginner-05">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-01.html#detail-06">FRM-01 / 06</a></td>
+<td>补写</td>
+<td><a id="frm-01-06"></a> 从两部门损益的偏差之和推导协方差项，说明零相关为何也不能直接加标准差。 <a href="../02_Core_Readings/FRM-01.html#beginner-06">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-02.html#detail-01">FRM-02 / 01</a></td>
+<td>补写</td>
+<td><a id="frm-02-01"></a> 用同一份锁价合同区分原料涨价和实物断供，识别仍在企业账上的损失。 <a href="../02_Core_Readings/FRM-02.html#beginner-01">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-02.html#detail-02">FRM-02 / 02</a></td>
+<td>补写</td>
+<td><a id="frm-02-02"></a> 先查谁有权承担风险，再用同一付款日的总额算所需授权和筹资约束。 <a href="../02_Core_Readings/FRM-02.html#beginner-02">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-03.html#detail-02">FRM-03 / 02</a></td>
+<td>补写</td>
+<td><a id="frm-03-02"></a> 用同一笔衍生品成交比较成交前审批、成交后监测分别能防住什么。 <a href="../02_Core_Readings/FRM-03.html#beginner-02">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-03.html#detail-03">FRM-03 / 03</a></td>
+<td>补写</td>
+<td><a id="frm-03-03"></a> 用集团限额落实到一笔新贷款的例子区分董事会与管理层职责，并检查额度分母。 <a href="../02_Core_Readings/FRM-03.html#beginner-03">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-03.html#detail-05">FRM-03 / 05</a></td>
+<td>补写</td>
+<td><a id="frm-03-05"></a> 把金融合同错录的后果拆成两个汇率状态下公司应收或应付的金额。 <a href="../02_Core_Readings/FRM-03.html#beginner-05">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-03.html#detail-06">FRM-03 / 06</a></td>
+<td>保留</td>
+<td><a id="frm-03-06"></a> 原有同一次超限的对照已给出审计委员会、风险委员会、内部审计三种职责和证据标准。</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-04.html#detail-03">FRM-04 / 03</a></td>
+<td>补写</td>
+<td><a id="frm-04-03"></a> 把保护买卖链拆成两个付款日，区分合同净头寸、眼前现金与最终违约损失。 <a href="../02_Core_Readings/FRM-04.html#beginner-03">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-05.html#detail-03">FRM-05 / 03</a></td>
+<td>补写</td>
+<td><a id="frm-05-03"></a> 以 100 元自有资金加 50 元借款，量化改变借款利率对同一组合期望收益的影响。 <a href="../02_Core_Readings/FRM-05.html#beginner-03">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-05.html#detail-04">FRM-05 / 04</a></td>
+<td>补写</td>
+<td><a id="frm-05-04"></a> 从风险资产在总本金中的权重消元得出 CML 斜率，并把同一资产放回 SML 的适用范围。 <a href="../02_Core_Readings/FRM-05.html#beginner-04">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-05.html#detail-05">FRM-05 / 05</a></td>
+<td>补写</td>
+<td><a id="frm-05-05"></a> 通过相同期末期望和相反 beta 的两个头寸，推导折现率如何影响今天愿付的钱。 <a href="../02_Core_Readings/FRM-05.html#beginner-05">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-06.html#detail-04">FRM-06 / 04</a></td>
+<td>补写</td>
+<td><a id="frm-06-04"></a> 把两行套保方程还原成盈亏账，计算取整后在指定双因子变动下的实际残余金额。 <a href="../02_Core_Readings/FRM-06.html#beginner-04">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-07.html#detail-01">FRM-07 / 01</a></td>
+<td>补写</td>
+<td><a id="frm-07-01"></a> 用同一客户的当前值、限额占用和可贷余额分清聚合前后的授信决定。 <a href="../02_Core_Readings/FRM-07.html#beginner-01">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-07.html#detail-02">FRM-07 / 02</a></td>
+<td>补写</td>
+<td><a id="frm-07-02"></a> 以金额总计完全不变但客户越限状态翻转的反例，说明要在什么层级对账。 <a href="../02_Core_Readings/FRM-07.html#beginner-02">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-08.html#detail-03">FRM-08 / 03</a></td>
+<td>补写</td>
+<td><a id="frm-08-03"></a> 以应收账款的现金时间线解释风险拥有者、预警指标和独立复核各自做什么。 <a href="../02_Core_Readings/FRM-08.html#beginner-03">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-08.html#detail-04">FRM-08 / 04</a></td>
+<td>保留</td>
+<td><a id="frm-08-04"></a> 已有两个同样零损失团队选择立即上报或延迟登记的对照，并给出识别“登记多”原因的证据。</td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-10.html#detail-01">FRM-10 / 01</a></td>
+<td>补写</td>
+<td><a id="frm-10-01"></a> 把未来贷款回款、今天证券价格和明早续借金额放到同一时间线上。 <a href="../02_Core_Readings/FRM-10.html#beginner-01">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-10.html#detail-02">FRM-10 / 02</a></td>
+<td>补写</td>
+<td><a id="frm-10-02"></a> 从抵押价值和贷款本金写出房主权益与银行回收，并说明 LTV 超过 100% 何时形成损失。 <a href="../02_Core_Readings/FRM-10.html#beginner-02">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-10.html#detail-04">FRM-10 / 04</a></td>
+<td>补写</td>
+<td><a id="frm-10-04"></a> 让同一笔贷款走过撮合、出资、转卖、评级和还款，比较谁承诺承担首损。 <a href="../02_Core_Readings/FRM-10.html#beginner-04">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-10.html#detail-06">FRM-10 / 06</a></td>
+<td>补写</td>
+<td><a id="frm-10-06"></a> 保持同样现金流入，比较有抵押借款和普通股注资对资本及未来付款的不同影响。 <a href="../02_Core_Readings/FRM-10.html#beginner-06">读补写段</a></td>
+</tr>
+<tr>
+<td><a href="../02_Core_Readings/FRM-11.html#detail-02">FRM-11 / 02</a></td>
+<td>保留</td>
+<td><a id="frm-11-02"></a> 现有投诉与正式认定、雇主留任与 GARP 可能处分的配对情景已说明行动主体和后果条件。</td>
+</tr>
+</tbody></table></div>
+<h2 id="数值复算">数值复算</h2>
+<p>从题设独立代入，核对 56 个结果。金额单位及百分数的分母以对应小节为准。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>学习目标</th>
+<th>复核对象</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>FRM-01 / 01</td>
+<td>到期 80 和 60 元时的期货损益及净采购款（元）</td>
+<td>1000、−1000、7000、7000</td>
+</tr>
+<tr>
+<td>FRM-01 / 05</td>
+<td>急售损失与资金缺口（万元）</td>
+<td>8、5</td>
+</tr>
+<tr>
+<td>FRM-01 / 06</td>
+<td>相关为 +1、0、−1 时的组合标准差（万元）</td>
+<td>14、10、2</td>
+</tr>
+<tr>
+<td>FRM-02 / 01</td>
+<td>如约采购、临时采购与成本差额（元）</td>
+<td>1000、1200、200</td>
+</tr>
+<tr>
+<td>FRM-02 / 02</td>
+<td>两种集团追保、台级超限与乙超集团偏好（万元）</td>
+<td>770、870、20、70</td>
+</tr>
+<tr>
+<td>FRM-03 / 03</td>
+<td>采用新增融资与替换融资的行业占比（%）</td>
+<td>21.90、23</td>
+</tr>
+<tr>
+<td>FRM-03 / 05</td>
+<td>美元升至 8、跌至 6 时银行卖出期权和远期的到期净收入（元）</td>
+<td>−100、0、−100、100</td>
+</tr>
+<tr>
+<td>FRM-04 / 03</td>
+<td>收到抵押同日或相隔一天时的当日净用现（万元）</td>
+<td>0、6</td>
+</tr>
+<tr>
+<td>FRM-05 / 03</td>
+<td>投资组合的期末预期值、两种利率的应还金额、权益回报（%）</td>
+<td>163.5、51.5、54、12、9.5</td>
+</tr>
+<tr>
+<td>FRM-05 / 04</td>
+<td>票据/市场各半的组合预期收益（元）、市场波动比例</td>
+<td>5、.5</td>
+</tr>
+<tr>
+<td>FRM-05 / 05</td>
+<td>负、正 beta 的必要收益与相应现价</td>
+<td>.01、100、.05、96.19</td>
+</tr>
+<tr>
+<td>FRM-06 / 04</td>
+<td>整数手残余斜率与两因子冲击的净损益（万元）</td>
+<td>4、2、−3</td>
+</tr>
+<tr>
+<td>FRM-07 / 01</td>
+<td>已用额度和新增前的余量（万元）</td>
+<td>140、10</td>
+</tr>
+<tr>
+<td>FRM-07 / 02</td>
+<td>实际越限、可用余额、错报余量（万元）</td>
+<td>1、3、1</td>
+</tr>
+<tr>
+<td>FRM-08 / 03</td>
+<td>周五工资付清后的余缺（万元）</td>
+<td>5、−10</td>
+</tr>
+<tr>
+<td>FRM-10 / 01</td>
+<td>两种预期下的估值与第二种情形的明早缺口（元）</td>
+<td>100、90、5</td>
+</tr>
+<tr>
+<td>FRM-10 / 02</td>
+<td>借款人权益（万）、损失率（%）、LTV（%）</td>
+<td>−5、5.26、105.56</td>
+</tr>
+<tr>
+<td>FRM-10 / 04</td>
+<td>不追索时持有人损失、发起人首损、持有人剩余损失（万元）</td>
+<td>20、10、10</td>
+</tr>
+<tr>
+<td>FRM-10 / 06</td>
+<td>同一流入下的贷款后权益与普通股注资后权益</td>
+<td>−15、−7</td>
+</tr>
+</tbody></table></div>
+<footer class="page-foot"><a href="../../08_Quality_Checks/Beginner-FRM.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article></main></body></html>

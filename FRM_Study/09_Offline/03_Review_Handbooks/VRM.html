@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Valuation and Risk Models · 复习摘要 · FRM 自学资料库</title><link rel="stylesheet" href="../assets/katex.min.css"><link rel="stylesheet" href="../assets/study.css"></head><body data-page="VRM"><a class="skip" href="#lesson">跳到正文</a><header class="banner"><div class="banner-inner"><a class="brand" href="../README.html">FRM 自学资料库</a><nav class="global-nav" aria-label="资料库导航"><a href="../00_Start_Here/Route.html">阅读路线</a><a href="../00_Start_Here/Scope.html">官方范围</a><a href="Glossary.html">术语</a><a href="Formulas.html">公式</a></nav></div></header><main class="shell single"><article id="lesson"><h1>Valuation and Risk Models · 复习摘要</h1>
+<p>一道题先定<strong>估值日与持有期、头寸方向与金额单位、要求的输出</strong>。一张面值 100 的债可同时有 98 元全价、4.8% YTM、4.2 年 duration 和每 bp 约 .041 元 DV01。这四个数字无法替换使用。下表按要做的决定排列。</p>
+<div class="table-frame" role="region" aria-label="可横向阅读的表格" tabindex="0"><table>
+<thead>
+<tr>
+<th>需要做的判断</th>
+<th>解题路径</th>
+<th>返回例题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>交易簿的一天尾部</td>
+<td>固定今日仓位，可重放同日历史冲击、以 delta 和协方差近似，或抽路径重估。将损益改为正损失，按分位数／最坏概率质量求 VaR／ES。</td>
+<td><a href="../02_Core_Readings/VRM-01.html#lo-04">阈值与尾均值</a> · <a href="../02_Core_Readings/VRM-02.html#lo-03">三种引擎</a></td>
+</tr>
+<tr>
+<td>市场昨天的冲击该保留多久</td>
+<td>EWMA 给平方创新几何递减权重；平稳 GARCH 把预测拉回长期方差。累计持有期用逐日方差预测之和。协方差也必须同步更新。</td>
+<td><a href="../02_Core_Readings/VRM-03.html#lo-05">波动的更新与回复</a></td>
+</tr>
+<tr>
+<td>信贷员拟授信给客户</td>
+<td>评级映射、条件 PD → 生存与边际 PD → 违约时敞口及回收 → EL。主权外币负债还要逐币种看偿还能力及意愿。</td>
+<td><a href="../02_Core_Readings/VRM-04.html#lo-08">评级迁移</a> · <a href="../02_Core_Readings/VRM-05.html#lo-03">国家与主权</a></td>
+</tr>
+<tr>
+<td>贷款池坏年资本</td>
+<td>先求单笔、池的平均坏账，再定义 UL 的口径。独立同质池用二项；共同因子驱动时可用 Vasicek，包含迁移时按终态重估；Euler 用边际贡献分摊。</td>
+<td><a href="../02_Core_Readings/VRM-06.html#lo-07">Vasicek</a> · <a href="../02_Core_Readings/VRM-06.html#lo-09">Euler</a></td>
+</tr>
+<tr>
+<td>没有足够历史事件</td>
+<td>定义事件与观察阈值、分开频率与严重度，再用情景挑战尾部。监管资本应区分历史和适用版本。全行压力测试需对齐多风险路径并明确可执行行动。</td>
+<td><a href="../02_Core_Readings/VRM-07.html#lo-04">操作损失</a> · <a href="../02_Core_Readings/VRM-08.html#lo-05">反向压力</a></td>
+</tr>
+<tr>
+<td>报一张债券价格</td>
+<td>列日期与现金流、乘同币种贴现因子得到全价，扣应计才是净价。已知价格可反求单一 YTM 或曲线 Z-spread。持有收益另算卖价及再投资。</td>
+<td><a href="../02_Core_Readings/VRM-09.html#lo-05">复制组合</a> · <a href="../02_Core_Readings/VRM-10.html#lo-03">曲线报价</a> · <a href="../02_Core_Readings/VRM-11.html#lo-09">滚降</a></td>
+</tr>
+<tr>
+<td>用另一张债抵消损失</td>
+<td>平移用金额 DV01 配手数，较大平移加金额凸性；分段冲击用 KR01 向量解方程。PCA 把节点协方差旋转为不相关方向，注意剩余风险。</td>
+<td><a href="../02_Core_Readings/VRM-12.html#lo-07">金额久期与凸性</a> · <a href="../02_Core_Readings/VRM-13.html#lo-04">多节点对冲</a></td>
+</tr>
+<tr>
+<td>报价或对冲一张期权</td>
+<td>先定标的、股息、执行方式，再用复制、风险中性树或欧式 BSM。树从到期向前算，美式逐结点比较执行价值。按量加总 Greeks，先用期权调 gamma 再用标的调 delta。</td>
+<td><a href="../02_Core_Readings/VRM-14.html#lo-01">两步树</a> · <a href="../02_Core_Readings/VRM-15.html#lo-04">BSM</a> · <a href="../02_Core_Readings/VRM-16.html#lo-06">调仓</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="离开笔记做三次反证">离开笔记做三次反证</h2>
+<ol>
+<li>有人说两只贷款单笔 95% VaR 均为零，合并也为零。画两块互斥的 3% 违约区域，找合并损失的 95% 分位。检验是否混用了平均与分位。</li>
+<li>一份报告把“九个月后某日的波动率预测”直接用于“九个月累计亏损”。写出未来每日条件方差之和，标出需要不自相关、常数方差或分布假设的位置。</li>
+<li>对冲交易员把不同合约按张数加总 delta 或 DV01。用每张股数、每百面值报价及币种还原金额，重新计算。如果只要求累计浮亏，别把融资额、期权权利金或尾部资本算第二次。</li>
+</ol>
+<p>配套查阅 <a href="Formulas.html">公式手册</a> · <a href="../07_Sources/VRM.html">来源说明</a> · <a href="../08_Quality_Checks/VRM.html">数值核算</a>。</p>
+<footer class="page-foot"><a href="../../03_Review_Handbooks/VRM.md">可编辑的 Markdown 原文</a><a href="#lesson">返回篇首 ↑</a></footer></article></main></body></html>
