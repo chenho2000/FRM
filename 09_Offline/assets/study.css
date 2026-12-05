@@ -159,3 +159,33 @@ body[data-page="Scope"] .table-frame tbody td:nth-child(3):before{content:'æ¥æº
 }
 
 .toc a[aria-current] { background: var(--pale); color: var(--green); font-weight: 700; box-shadow: inset 3px 0 var(--green); }
+
+/* Shared masthead and textbook typography. */
+@media screen {
+  :root { --ink:#1c2841; --muted:#52617a; --green:#284ca2; --paper:#fff; --canvas:#f3f4f7; --border:#d8dce5; --pale:#edf1fa; }
+  .banner { background:var(--paper); }
+  .banner-inner { max-width:78rem; min-height:3.8rem; }
+  .brand { gap:.65rem; letter-spacing:-.02em; }
+  .brand::before { box-sizing:border-box; width:1.65rem; height:1.65rem; margin:0; transform:none; border:0; border-radius:.35rem; background:linear-gradient(135deg,transparent 35%,#adc6ff 36% 43%,transparent 44%) .24rem .22rem / 1rem 1rem no-repeat,linear-gradient(135deg,transparent 48%,white 49% 59%,transparent 60%) .4rem .38rem / 1rem 1rem no-repeat,#233c87; }
+  body:not([data-page="README"]) .shell { grid-template-columns:minmax(0,1fr) minmax(11rem,15rem); }
+  article:has(.chapter-heading) { border-top:4px solid #304d92; }
+  h1.chapter-heading { margin:0 0 1.2rem; padding-bottom:1.15rem; border-bottom:1px solid var(--border); font:650 clamp(2rem,3.6vw,3.1rem)/1.28 "Songti SC","Noto Serif CJK SC",serif; }
+  .chapter-code { display:block; color:var(--green); margin-bottom:.75rem; font:650 .87rem/1.5 ui-monospace,monospace; letter-spacing:.09em; }
+  .chapter-separator { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  .lesson-brief { padding:.6rem 1rem; border-left:3px solid #758ac2; background:var(--pale); margin:0; }
+  .lesson-brief strong:first-child { color:var(--green); margin-right:.25rem; }
+  .lesson-path { color:var(--muted); font-size:.9rem; padding:.6rem 0 .9rem; border-bottom:1px solid var(--border); }
+  .lesson-pager { margin-top:2rem; padding:1rem 1.1rem; background:var(--pale); border-radius:.6rem; }
+  .toc { background:var(--paper); border:1px solid var(--border); padding:.75rem 1rem; border-radius:.8rem; }
+  .toc>p { margin:.35rem 0 .7rem; }
+  .toc li { margin:0 0 .25rem; }
+}
+@media screen and (max-width:650px) {
+  .banner-inner { min-height:0; gap:0 .6rem; padding:.2rem .9rem; }
+  .global-nav { gap:0 .5rem; }
+  .banner .brand { margin-right:auto; }
+  h1.chapter-heading { font-size:clamp(1.7rem,6.2vw,2.2rem); }
+}
+@media screen and (prefers-color-scheme:dark) {
+  :root { --ink:#edf1fc; --muted:#b6c2d9; --green:#b1c5ff; --paper:#20283a; --canvas:#151a27; --border:#39445c; --pale:#293650; }
+}

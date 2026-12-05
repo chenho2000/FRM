@@ -8,7 +8,7 @@
     } catch { /* Storage can be unavailable in private browsing. */ }
   }
 
-  const start = document.querySelector('.cover .start');
+  const start = document.querySelector('#study-home .start');
   if (start) {
     const label = start.firstChild;
     const note = document.querySelector('#last-reading');
