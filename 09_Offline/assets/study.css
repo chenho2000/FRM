@@ -98,3 +98,5 @@ body[data-page="Scope"] .table-frame tbody td:nth-child(3):before{content:'Êù•Ê∫
 @media print {
   .shortcuts,.cover .start { display: none; }
 }
+
+.cover #last-reading { font-size: .9rem; color: #e3ecd9; margin: .75rem 0 0; }
